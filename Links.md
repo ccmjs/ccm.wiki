@@ -1,0 +1,5 @@
+* [DMS@akless-components](https://ccmjs.github.io/akless-components/dms/)
+* [DMS@digital-maker-space](https://ccmjs.github.io/digital-maker-space/dms/)
+* [ccm@LEA](https://lea.hochschule-bonn-rhein-sieg.de/goto.php?target=crs_236796&client_id=db_040811)
+* [ccm@OpenOLAT](https://olat.vcrp.de/url/RepositoryEntry/1559986842)
+* [Bookmarklets](https://akless.github.io/akless/we/bookmarklets.html)
