@@ -3,3 +3,8 @@
 * [ccm@LEA](https://lea.hochschule-bonn-rhein-sieg.de/goto.php?target=crs_236796&client_id=db_040811)
 * [ccm@OpenOLAT](https://olat.vcrp.de/url/RepositoryEntry/1559986842)
 * [Bookmarklets](https://akless.github.io/akless/we/bookmarklets.html)
+* [cloze-build.mp4](https://akless.github.io/akless/resources/cloze-build.mp4)
+* [se-ws15-teambuild.mp4](https://akless.github.io/akless/resources/se-ws15-teambuild.mp4)
+* [quiz-build.mp4](https://akless.github.io/akless/resources/quiz-build.mp4)
+* [realtime.mp4](https://akless.github.io/akless/resources/realtime.mp4)
+* [kanban-board.mp4](https://akless.github.io/akless/resources/kanban-board.mp4)
