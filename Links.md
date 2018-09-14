@@ -9,3 +9,5 @@
 * [realtime.mp4 (ECL)](https://akless.github.io/akless/resources/realtime.mp4)
 * [kanban-board.mp4](https://akless.github.io/akless/resources/kanban-board.mp4)
 * [Architekturen für offene Bildungsressourcen](https://docs.google.com/presentation/d/1IOHjsOc-Z2Ts8PzCDapvIhoIkKzpoy3r051kq5zcm5M/edit?usp=sharing)
+* [WE-App SoSe 2016](https://kaul.inf.h-brs.de/ccm/we_guest.html)
+* [KLR-App SoSe 2016](https://kaul.inf.h-brs.de/ccm/klr_guest.html)
