@@ -8,3 +8,4 @@
 * [quiz-build.mp4](https://akless.github.io/akless/resources/quiz-build.mp4)
 * [realtime.mp4 (ECL)](https://akless.github.io/akless/resources/realtime.mp4)
 * [kanban-board.mp4](https://akless.github.io/akless/resources/kanban-board.mp4)
+* [Architekturen für offene Bildungsressourcen](https://docs.google.com/presentation/d/1IOHjsOc-Z2Ts8PzCDapvIhoIkKzpoy3r051kq5zcm5M/edit?usp=sharing)
