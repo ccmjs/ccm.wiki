@@ -6,5 +6,5 @@
 * [cloze-build.mp4](https://akless.github.io/akless/resources/cloze-build.mp4)
 * [se-ws15-teambuild.mp4](https://akless.github.io/akless/resources/se-ws15-teambuild.mp4)
 * [quiz-build.mp4](https://akless.github.io/akless/resources/quiz-build.mp4)
-* [realtime.mp4](https://akless.github.io/akless/resources/realtime.mp4)
+* [realtime.mp4@ECL](https://akless.github.io/akless/resources/realtime.mp4)
 * [kanban-board.mp4](https://akless.github.io/akless/resources/kanban-board.mp4)
