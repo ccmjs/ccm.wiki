@@ -11,9 +11,9 @@
 * [WE-App SoSe 2016](https://kaul.inf.h-brs.de/ccm/we_guest.html)
 * [KLR-App SoSe 2016](https://kaul.inf.h-brs.de/ccm/klr_guest.html)
 
-### 2017
+## 2017
 
-#### [VIDEO] Exemplary Creation of an App from a Component via an Input Mask
+### [VIDEO] Exemplary Creation of an App from a Component via an Input Mask
 
 Short video showing the creation of a fill-in-the-blank text and the subsequent embedding in the ILIAS-based LEA learning platform.
 
@@ -21,7 +21,7 @@ Link: [https://akless.github.io/akless/resources/cloze-build.mp4](https://akless
 
 The video is from 2017 and shows an older version of the input mask. You find the newest version in the _Digital Maker Space_.
 
-#### [VIDEO] Creation of an Quiz with pure HTML
+### [VIDEO] Creation of an Quiz with pure HTML
 
 Short video that shows the creation of a Quiz with pure HTML via Quiz Component.
 
@@ -29,12 +29,12 @@ Link: [https://akless.github.io/akless/resources/quiz-build.mp4](https://akless.
 
 You find the newest version of the quiz Component in the _Digital Maker Space_.
 
-### 2015
+## 2015
 
-#### [VIDEO] Realtime Team Building in Auditorium
+### [VIDEO] Realtime Team Building in Auditorium
 
 Short video that shows the first time we used the realtime team building component in auditorium with hundreds of students.
 
 Link: [https://akless.github.io/akless/resources/se-ws15-teambuild.mp4](https://akless.github.io/akless/resources/se-ws15-teambuild.mp4)
 
-The video is from 2015 and shows an older version of the team building component. You find the newest version in the _Digital Maker Space_.
+The video from 2015 shows an old version of the team building component. You find the newest version in the _Digital Maker Space_.
