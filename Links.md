@@ -28,7 +28,7 @@ Presentation of _ccm_ technology for master students in computer science (german
 
 ## 2017
 
-### [Scientific Publication] Game Changer for Online Learning Driven by Advances in Web Technology
+### [Paper] Game Changer for Online Learning Driven by Advances in Web Technology
 
 Accepted Paper for E-Learning 2017, Multi Conference on Computer Science and Information Systems (MCCSIS) which reports from the _ccm_ technology.
 
