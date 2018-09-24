@@ -11,11 +11,11 @@
 
 Place to Publish, Create and Share _ccm_ Components and Modular Apps.
 
-Link: (https://ccmjs.github.io/digital-maker-space/)[https://ccmjs.github.io/digital-maker-space/]
+Link: [https://ccmjs.github.io/digital-maker-space/](https://ccmjs.github.io/digital-maker-space/)
 
 ### [Video] "ccm-Vortrag für Entwickler"
 
-Link: (https://youtu.be/--ypyvtG8T8)[https://youtu.be/--ypyvtG8T8]
+Link: [https://youtu.be/--ypyvtG8T8](https://youtu.be/--ypyvtG8T8)
 
 Presentation of _ccm_ technology for master students in computer science (german).
 
@@ -25,7 +25,7 @@ Presentation of _ccm_ technology for master students in computer science (german
 
 Presentation of _ccm_ technology on Free and Open Source Software Conference in 2017.
 
-Link: (https://youtu.be/kCdsBFbAQqY)[https://youtu.be/kCdsBFbAQqY]
+Link: [https://youtu.be/kCdsBFbAQqY](https://youtu.be/kCdsBFbAQqY)
 
 ### [Video] Exemplary Creation of an App from a Component via an Input Mask
 
@@ -61,13 +61,13 @@ Link: [https://youtu.be/lHGlEF-5iKw](https://youtu.be/lHGlEF-5iKw)
 
 ### [Mobile Web-App] Complete Web Engineering Course
 
-Link: (https://kaul.inf.h-brs.de/ccm/we_guest.html)[https://kaul.inf.h-brs.de/ccm/we_guest.html]
+Link: [https://kaul.inf.h-brs.de/ccm/we_guest.html](https://kaul.inf.h-brs.de/ccm/we_guest.html)
 
 The hole course was build up with Components based on _ccm_ technology. The app starts in guest mode.
 
 ### [Mobile Web-App] Complete Business Administration Course
 
-Link: (https://kaul.inf.h-brs.de/ccm/klr_guest.html)[https://kaul.inf.h-brs.de/ccm/klr_guest.html]
+Link: [https://kaul.inf.h-brs.de/ccm/klr_guest.html](https://kaul.inf.h-brs.de/ccm/klr_guest.html)
 
 The hole course was build up with Components based on _ccm_ technology. The app starts in guest mode.
 
