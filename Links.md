@@ -89,3 +89,9 @@ Short video that shows the first time we used the realtime team building compone
 Link: [https://akless.github.io/akless/resources/se-ws15-teambuild.mp4](https://akless.github.io/akless/resources/se-ws15-teambuild.mp4)
 
 The video from 2015 shows an old version of the team building component. You find the newest version in the [Digital Maker Space](#website-digital-maker-space-dms).
+
+### [Thesis] Master Thesis
+
+Master Thesis from André Kless with title "Eingebettetes kollaboratives E-Learning" (german). The result of this Thesis was the first version of the Client-site Component Model: _ccm_ v1.0.0.
+
+Link: [https://drive.google.com/file/d/0B6z-kFS_v5agYnRhUXZpaHBNajA/view?usp=sharing](https://drive.google.com/file/d/0B6z-kFS_v5agYnRhUXZpaHBNajA/view?usp=sharing)
