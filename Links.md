@@ -72,13 +72,13 @@ Presentation of _ccm_ technology on Free and Open Source Software Conference in 
 
 Link: [https://kaul.inf.h-brs.de/ccm/we_guest.html](https://kaul.inf.h-brs.de/ccm/we_guest.html)
 
-The hole course was build up with Components based on _ccm_ technology. The app starts in guest mode.
+The hole course was build up with Components based on _ccm_ technology.
 
 ### [Mobile Web-App] Complete Business Administration Course
 
 Link: [https://kaul.inf.h-brs.de/ccm/klr_guest.html](https://kaul.inf.h-brs.de/ccm/klr_guest.html)
 
-The hole course was build up with Components based on _ccm_ technology. The app starts in guest mode.
+The hole course was build up with Components based on _ccm_ technology.
 
 ## 2015
 
