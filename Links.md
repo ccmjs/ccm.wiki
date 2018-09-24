@@ -21,6 +21,12 @@ Presentation of _ccm_ technology for master students in computer science (german
 
 ## 2017
 
+### [Website] Web Component Cloud (W2C)
+
+Create Apps interactively out of components.
+
+Link: [https://tkless.github.io/w2c/components.html](https://tkless.github.io/w2c/components.html)
+
 ### [Video] "Modular Web"
 
 Presentation of _ccm_ technology on Free and Open Source Software Conference in 2017.
