@@ -92,6 +92,6 @@ The video from 2015 shows an old version of the team building component. You fin
 
 ### [Master Thesis] Eingebettetes kollaboratives E-Learning
 
-Master Thesis in Computer Science from André Kless with title "Eingebettetes kollaboratives E-Learning" (german). The result of the Thesis was the first version of the Client-site Component Model: _ccm_ v1.0.0.
+Master Thesis in Computer Science from André Kless with the title "Eingebettetes kollaboratives E-Learning" (german). The result of the Thesis was the first version of the Client-site Component Model: _ccm_ v1.0.0.
 
 Link: [https://drive.google.com/file/d/0B6z-kFS_v5agYnRhUXZpaHBNajA/view?usp=sharing](https://drive.google.com/file/d/0B6z-kFS_v5agYnRhUXZpaHBNajA/view?usp=sharing)
