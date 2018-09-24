@@ -87,4 +87,4 @@ Short video that shows the first time we used the realtime team building compone
 
 Link: [https://akless.github.io/akless/resources/se-ws15-teambuild.mp4](https://akless.github.io/akless/resources/se-ws15-teambuild.mp4)
 
-The video from 2015 shows an old version of the team building component. You find the newest version in the _Digital Maker Space_.
+The video from 2015 shows an old version of the team building component. You find the newest version in the [Digital Maker Space](#website-digital-maker-space-dms).
