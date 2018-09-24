@@ -64,8 +64,8 @@ The video from 2017 shows an old version of the kanban board component. You find
 
 Presentation of _ccm_ technology on Free and Open Source Software Conference in 2016 (german).
 
-* Video: [Link](https://youtu.be/lHGlEF-5iKw)
-* Slides: [Link](https://docs.google.com/presentation/d/e/2PACX-1vSNnQAwTRWMuqBRyHy7Cn5-bCN6MFG0UxHtVcd4NGPSUdDTqr7unCF5PM9AaH6kHXhlSZyPs_wlXkIt/pub?start=false&loop=false&delayms=3000)
+* [Video](https://youtu.be/lHGlEF-5iKw)
+* [Slides](https://docs.google.com/presentation/d/e/2PACX-1vSNnQAwTRWMuqBRyHy7Cn5-bCN6MFG0UxHtVcd4NGPSUdDTqr7unCF5PM9AaH6kHXhlSZyPs_wlXkIt/pub?start=false&loop=false&delayms=3000)
 
 ### [Mobile Web-App] Complete Web Engineering Course
 
