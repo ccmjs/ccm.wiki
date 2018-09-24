@@ -13,6 +13,12 @@ Place to Publish, Create and Share _ccm_ Components and Modular Apps.
 
 Link: (https://ccmjs.github.io/digital-maker-space/)[https://ccmjs.github.io/digital-maker-space/]
 
+### [Video] "ccm-Vortrag für Entwickler"
+
+Link: (https://youtu.be/--ypyvtG8T8)[https://youtu.be/--ypyvtG8T8]
+
+Presentation of _ccm_ technology for master students in computer science (german).
+
 ## 2017
 
 ### [Video] "Modular Web"
@@ -49,7 +55,7 @@ The video from 2017 shows an old version of the kanban board component. You find
 
 ### [Video] "Komponenten für das WWW: Das Client-side Component Model (ccm)"
 
-Presentation of _ccm_ technology on Free and Open Source Software Conference in 2016.
+Presentation of _ccm_ technology on Free and Open Source Software Conference in 2016 (german).
 
 Link: (https://youtu.be/lHGlEF-5iKw)[https://youtu.be/lHGlEF-5iKw]
 
