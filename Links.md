@@ -24,6 +24,8 @@ The video is from 2017 and shows an older version of the input mask. You find th
 
 #### [VIDEO] Team building
 
+Short video that shows the first time we used the realtime team building component in auditorium with hundreds of students.
+
 Link: [https://akless.github.io/akless/resources/se-ws15-teambuild.mp4](https://akless.github.io/akless/resources/se-ws15-teambuild.mp4)
 
 The video is from 2015 and shows an older version of the team building component. You find the newest version in the _Digital Maker Space_.
