@@ -27,11 +27,12 @@ Presentation of _ccm_ technology for master students in computer science (german
 
 ## 2017
 
-### [Video] "Modular Web"
+### [Presentation] Modular Web
 
 Presentation of _ccm_ technology on Free and Open Source Software Conference in 2017.
 
-Link: [https://youtu.be/kCdsBFbAQqY](https://youtu.be/kCdsBFbAQqY)
+* Video: [Link](https://youtu.be/kCdsBFbAQqY)
+* Slides: [Link](https://docs.google.com/presentation/d/e/2PACX-1vS4oL-3hnEFz_hn0sjRFGvK555j_-Hw6nuh52b8KgNOfj0iFCREZj7gBwHJNHRVjr2s3jf-kceB5ent/pub?start=false&loop=false&delayms=3000)
 
 ### [Video] Exemplary Creation of an App from a Component via an Input Mask
 
