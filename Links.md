@@ -41,6 +41,12 @@ The video from 2017 shows an old version of the kanban board component. You find
 
 ## 2016
 
+### [YouTube] Komponenten für das WWW: Das Client-side Component Model (ccm)
+
+Presentation of _ccm_ technology on Free and Open Source Software Conference (FrOSCon) e.V. in 2016.
+
+Link: (https://youtu.be/lHGlEF-5iKw)[https://youtu.be/lHGlEF-5iKw]
+
 ### [Mobile Web-App] Complete Web Engineering Course
 
 Link: (https://kaul.inf.h-brs.de/ccm/we_guest.html)[https://kaul.inf.h-brs.de/ccm/we_guest.html]
