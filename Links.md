@@ -13,6 +13,12 @@ Place to Publish, Create and Share _ccm_ Components and Modular Apps.
 
 Link: [https://ccmjs.github.io/digital-maker-space/](https://ccmjs.github.io/digital-maker-space/)
 
+### [Website] Web Component Cloud (W2C)
+
+Create Apps interactively out of components.
+
+Link: [https://tkless.github.io/w2c/components.html](https://tkless.github.io/w2c/components.html)
+
 ### [Video] "ccm-Vortrag für Entwickler"
 
 Link: [https://youtu.be/--ypyvtG8T8](https://youtu.be/--ypyvtG8T8)
@@ -20,12 +26,6 @@ Link: [https://youtu.be/--ypyvtG8T8](https://youtu.be/--ypyvtG8T8)
 Presentation of _ccm_ technology for master students in computer science (german).
 
 ## 2017
-
-### [Website] Web Component Cloud (W2C)
-
-Create Apps interactively out of components.
-
-Link: [https://tkless.github.io/w2c/components.html](https://tkless.github.io/w2c/components.html)
 
 ### [Video] "Modular Web"
 
