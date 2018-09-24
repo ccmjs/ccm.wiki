@@ -1,16 +1,21 @@
-* [DMS@digital-maker-space](https://ccmjs.github.io/digital-maker-space/)
 * [ccm@LEA](https://lea.hochschule-bonn-rhein-sieg.de/goto.php?target=crs_236796&client_id=db_040811)
 * [ccm@OpenOLAT](https://olat.vcrp.de/url/RepositoryEntry/1559986842)
 * [Bookmarklets](https://akless.github.io/akless/we/bookmarklets.html)
 * [Architekturen für offene Bildungsressourcen](https://docs.google.com/presentation/d/1IOHjsOc-Z2Ts8PzCDapvIhoIkKzpoy3r051kq5zcm5M/edit?usp=sharing)
-* [WE-App SoSe 2016](https://kaul.inf.h-brs.de/ccm/we_guest.html)
-* [KLR-App SoSe 2016](https://kaul.inf.h-brs.de/ccm/klr_guest.html)
 
 # Materials to _ccm_
 
+## 2018
+
+### [Website] Digital Maker Space (DMS)
+
+Place to Publish, Create and Share _ccm_ Components and Modular Apps.
+
+Link: (https://ccmjs.github.io/digital-maker-space/)[https://ccmjs.github.io/digital-maker-space/]
+
 ## 2017
 
-### [VIDEO] Exemplary Creation of an App from a Component via an Input Mask
+### [Video] Exemplary Creation of an App from a Component via an Input Mask
 
 Short video showing the creation of a fill-in-the-blank text and the subsequent embedding in the ILIAS-based LEA learning platform.
 
@@ -18,7 +23,7 @@ Link: [https://akless.github.io/akless/resources/cloze-build.mp4](https://akless
 
 The video is from 2017 and shows an older version of the input mask. You find the newest version in the _Digital Maker Space_.
 
-### [VIDEO] Creation of an Quiz with pure HTML
+### [Video] Creation of an Quiz with pure HTML
 
 Short video that shows the creation of a Quiz with pure HTML via Quiz Component.
 
@@ -26,7 +31,7 @@ Link: [https://akless.github.io/akless/resources/quiz-build.mp4](https://akless.
 
 You find the newest version of the quiz Component in the _Digital Maker Space_.
 
-### [VIDEO] Demo of Cross-Platform Real-Time Collaboration
+### [Video] Demo of Cross-Platform Real-Time Collaboration
 
 Short video that shows a demo of kanban board component. The same kanban board app is embedded in two different Learning Platforms (ILIAS-based LEA platform and OpenOLAT) and changes are visible in realtime in both platforms.
 
