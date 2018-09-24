@@ -10,3 +10,20 @@
 * [Architekturen für offene Bildungsressourcen](https://docs.google.com/presentation/d/1IOHjsOc-Z2Ts8PzCDapvIhoIkKzpoy3r051kq5zcm5M/edit?usp=sharing)
 * [WE-App SoSe 2016](https://kaul.inf.h-brs.de/ccm/we_guest.html)
 * [KLR-App SoSe 2016](https://kaul.inf.h-brs.de/ccm/klr_guest.html)
+
+### 2017
+
+#### [VIDEO] Exemplary creation of an app from a component via an input mask
+Short video showing the creation of a fill-in-the-blank text and the subsequent embedding in the ILIAS-based LEA learning platform.
+
+Link: [https://akless.github.io/akless/resources/cloze-build.mp4](https://akless.github.io/akless/resources/cloze-build.mp4)
+
+The video is from 2017 and shows an older version of the input mask. You find the newest version in the _Digital Maker Space_.
+
+### 2015
+
+#### [VIDEO] Team building
+
+Link: [https://akless.github.io/akless/resources/se-ws15-teambuild.mp4](https://akless.github.io/akless/resources/se-ws15-teambuild.mp4)
+
+The video is from 2015 and shows an older version of the team building component. You find the newest version in the _Digital Maker Space_.
