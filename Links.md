@@ -36,13 +36,13 @@ The video from 2017 shows an old version of the kanban board component. You find
 
 ## 2016
 
-### Mobile Web-App for Web Engineering Course
+### [Mobile Web-App] Complete Web Engineering Course
 
 Link: (https://kaul.inf.h-brs.de/ccm/we_guest.html)[https://kaul.inf.h-brs.de/ccm/we_guest.html]
 
 The hole course was build up with Components based on _ccm_ technology. The app starts in guest mode.
 
-### Mobile Web-App for Business Administration Course
+### [Mobile Web-App] Complete Business Administration Course
 
 Link: (https://kaul.inf.h-brs.de/ccm/klr_guest.html)[https://kaul.inf.h-brs.de/ccm/klr_guest.html]
 
@@ -50,7 +50,7 @@ The hole course was build up with Components based on _ccm_ technology. The app 
 
 ## 2015
 
-### [VIDEO] Realtime Team Building in Auditorium
+### [Video] Realtime Team Building in Auditorium
 
 Short video that shows the first time we used the realtime team building component in auditorium.
 
