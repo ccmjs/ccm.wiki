@@ -19,9 +19,10 @@ Create Apps interactively out of components.
 
 Link: [https://tkless.github.io/w2c/components.html](https://tkless.github.io/w2c/components.html)
 
-### [Video] "ccm-Vortrag für Entwickler"
+### [Presentation] ccm-Vortrag für Entwickler
 
-Link: [https://youtu.be/--ypyvtG8T8](https://youtu.be/--ypyvtG8T8)
+* [Video](https://youtu.be/--ypyvtG8T8)
+* [Slides](https://docs.google.com/presentation/d/e/2PACX-1vR4iyNvWvoSou9zOKDDbL6StQ-yj1OSilCOT9_u5Rfe29x_O8aaVk-OUIMlmjYy1BLr1ChVhkEDnCfb/pub?start=false&loop=false&delayms=3000)
 
 Presentation of _ccm_ technology for master students in computer science (german).
 
@@ -31,8 +32,8 @@ Presentation of _ccm_ technology for master students in computer science (german
 
 Presentation of _ccm_ technology on Free and Open Source Software Conference in 2017.
 
-* Video: [Link](https://youtu.be/kCdsBFbAQqY)
-* Slides: [Link](https://docs.google.com/presentation/d/e/2PACX-1vS4oL-3hnEFz_hn0sjRFGvK555j_-Hw6nuh52b8KgNOfj0iFCREZj7gBwHJNHRVjr2s3jf-kceB5ent/pub?start=false&loop=false&delayms=3000)
+* [Video](https://youtu.be/kCdsBFbAQqY)
+* [Slides](https://docs.google.com/presentation/d/e/2PACX-1vS4oL-3hnEFz_hn0sjRFGvK555j_-Hw6nuh52b8KgNOfj0iFCREZj7gBwHJNHRVjr2s3jf-kceB5ent/pub?start=false&loop=false&delayms=3000)
 
 ### [Video] Exemplary Creation of an App from a Component via an Input Mask
 
