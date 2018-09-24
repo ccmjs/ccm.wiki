@@ -32,6 +32,8 @@ Presentation of _ccm_ technology for master students in computer science (german
 
 Accepted Paper for E-Learning 2017, Multi Conference on Computer Science and Information Systems (MCCSIS) which reports from the _ccm_ technology.
 
+* Link: [http://was.hs-koblenz.de/downloads/forschung/2017-07-31%20Game%20Changer%20for%20Online%20Learning%20Driven%20by%20Advances%20in%20Web%20Technology.pdf](http://was.hs-koblenz.de/downloads/forschung/2017-07-31%20Game%20Changer%20for%20Online%20Learning%20Driven%20by%20Advances%20in%20Web%20Technology.pdf)
+
 ### [Presentation] Modular Web
 
 Presentation of _ccm_ technology on Free and Open Source Software Conference in 2017.
