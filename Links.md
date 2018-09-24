@@ -15,6 +15,12 @@ Link: (https://ccmjs.github.io/digital-maker-space/)[https://ccmjs.github.io/dig
 
 ## 2017
 
+### [Video] "Modular Web"
+
+Presentation of _ccm_ technology on Free and Open Source Software Conference (FrOSCon) e.V. in 2017.
+
+Link: (https://youtu.be/kCdsBFbAQqY)[https://youtu.be/kCdsBFbAQqY]
+
 ### [Video] Exemplary Creation of an App from a Component via an Input Mask
 
 Short video showing the creation of a fill-in-the-blank text and the subsequent embedding in the ILIAS-based LEA learning platform.
@@ -41,7 +47,7 @@ The video from 2017 shows an old version of the kanban board component. You find
 
 ## 2016
 
-### [Video] Komponenten für das WWW: Das Client-side Component Model (ccm)
+### [Video] "Komponenten für das WWW: Das Client-side Component Model (ccm)"
 
 Presentation of _ccm_ technology on Free and Open Source Software Conference (FrOSCon) e.V. in 2016.
 
