@@ -40,7 +40,7 @@ Short video showing the creation of a fill-in-the-blank text and the subsequent 
 
 Link: [https://akless.github.io/akless/resources/cloze-build.mp4](https://akless.github.io/akless/resources/cloze-build.mp4)
 
-The video is from 2017 and shows an older version of the input mask. You find the newest version in the _Digital Maker Space_.
+The video is from 2017 and shows an older version of the input mask. You find the newest version in the [Digital Maker Space](#website-digital-maker-space-dms).
 
 ### [Video] Creation of an Quiz with pure HTML
 
@@ -48,7 +48,7 @@ Short video that shows the creation of a Quiz with pure HTML via Quiz Component.
 
 Link: [https://akless.github.io/akless/resources/quiz-build.mp4](https://akless.github.io/akless/resources/quiz-build.mp4)
 
-You find the newest version of the quiz Component in the _Digital Maker Space_.
+You find the newest version of the quiz Component in the [Digital Maker Space](#website-digital-maker-space-dms).
 
 ### [Video] Demo of Cross-Platform Real-Time Collaboration
 
@@ -56,7 +56,7 @@ Short video that shows a demo of kanban board component. The same kanban board a
 
 Link: [https://akless.github.io/akless/resources/kanban-board.mp4](https://akless.github.io/akless/resources/kanban-board.mp4)
 
-The video from 2017 shows an old version of the kanban board component. You find the newest version in the _Digital Maker Space_.
+The video from 2017 shows an old version of the kanban board component. You find the newest version in the [Digital Maker Space](#website-digital-maker-space-dms).
 
 ## 2016
 
