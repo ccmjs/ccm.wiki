@@ -21,10 +21,10 @@ Link: [https://tkless.github.io/w2c/components.html](https://tkless.github.io/w2
 
 ### [Presentation] ccm-Vortrag für Entwickler
 
+Presentation of _ccm_ technology for master students in computer science (german).
+
 * [Video](https://youtu.be/--ypyvtG8T8)
 * [Slides](https://docs.google.com/presentation/d/e/2PACX-1vR4iyNvWvoSou9zOKDDbL6StQ-yj1OSilCOT9_u5Rfe29x_O8aaVk-OUIMlmjYy1BLr1ChVhkEDnCfb/pub?start=false&loop=false&delayms=3000)
-
-Presentation of _ccm_ technology for master students in computer science (german).
 
 ## 2017
 
