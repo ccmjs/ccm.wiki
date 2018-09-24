@@ -11,13 +11,13 @@
 
 Place to Publish, Create and Share _ccm_ Components and Modular Apps.
 
-Link: [https://ccmjs.github.io/digital-maker-space/](https://ccmjs.github.io/digital-maker-space/)
+* [Link](https://ccmjs.github.io/digital-maker-space/)
 
 ### [Website] Web Component Cloud (W2C)
 
 Create Apps interactively out of components.
 
-Link: [https://tkless.github.io/w2c/components.html](https://tkless.github.io/w2c/components.html)
+* [Link](https://tkless.github.io/w2c/components.html)
 
 ### [Presentation] ccm-Vortrag für Entwickler
 
@@ -32,7 +32,7 @@ Presentation of _ccm_ technology for master students in computer science (german
 
 Accepted Paper for E-Learning 2017, Multi Conference on Computer Science and Information Systems (MCCSIS) which reports from the _ccm_ technology.
 
-* Link: [http://was.hs-koblenz.de/downloads/forschung/2017-07-31%20Game%20Changer%20for%20Online%20Learning%20Driven%20by%20Advances%20in%20Web%20Technology.pdf](http://was.hs-koblenz.de/downloads/forschung/2017-07-31%20Game%20Changer%20for%20Online%20Learning%20Driven%20by%20Advances%20in%20Web%20Technology.pdf)
+* [Link](http://was.hs-koblenz.de/downloads/forschung/2017-07-31%20Game%20Changer%20for%20Online%20Learning%20Driven%20by%20Advances%20in%20Web%20Technology.pdf)
 
 ### [Presentation] Modular Web
 
@@ -45,7 +45,7 @@ Presentation of _ccm_ technology on Free and Open Source Software Conference in 
 
 Short video showing the creation of a fill-in-the-blank text and the subsequent embedding in the ILIAS-based LEA learning platform.
 
-Link: [https://akless.github.io/akless/resources/cloze-build.mp4](https://akless.github.io/akless/resources/cloze-build.mp4)
+* [Link](https://akless.github.io/akless/resources/cloze-build.mp4)
 
 The video is from 2017 and shows an older version of the input mask. You find the newest version in the [Digital Maker Space](#website-digital-maker-space-dms).
 
@@ -53,7 +53,7 @@ The video is from 2017 and shows an older version of the input mask. You find th
 
 Short video that shows the creation of a Quiz with pure HTML via Quiz Component.
 
-Link: [https://akless.github.io/akless/resources/quiz-build.mp4](https://akless.github.io/akless/resources/quiz-build.mp4)
+* [Link](https://akless.github.io/akless/resources/quiz-build.mp4)
 
 You find the newest version of the quiz Component in the [Digital Maker Space](#website-digital-maker-space-dms).
 
@@ -61,7 +61,7 @@ You find the newest version of the quiz Component in the [Digital Maker Space](#
 
 Short video that shows a demo of kanban board component. The same kanban board app is embedded in two different Learning Platforms (ILIAS-based LEA platform and OpenOLAT) and changes are visible in realtime in both platforms.
 
-Link: [https://akless.github.io/akless/resources/kanban-board.mp4](https://akless.github.io/akless/resources/kanban-board.mp4)
+* [Link](https://akless.github.io/akless/resources/kanban-board.mp4)
 
 The video from 2017 shows an old version of the kanban board component. You find the newest version in the [Digital Maker Space](#website-digital-maker-space-dms).
 
@@ -76,13 +76,13 @@ Presentation of _ccm_ technology on Free and Open Source Software Conference in 
 
 ### [Mobile Web-App] Complete Web Engineering Course
 
-Link: [https://kaul.inf.h-brs.de/ccm/we_guest.html](https://kaul.inf.h-brs.de/ccm/we_guest.html)
+* [Link](https://kaul.inf.h-brs.de/ccm/we_guest.html)
 
 The hole course was build up with Components based on _ccm_ technology.
 
 ### [Mobile Web-App] Complete Business Administration Course
 
-Link: [https://kaul.inf.h-brs.de/ccm/klr_guest.html](https://kaul.inf.h-brs.de/ccm/klr_guest.html)
+* [Link](https://kaul.inf.h-brs.de/ccm/klr_guest.html)
 
 The hole course was build up with Components based on _ccm_ technology.
 
@@ -92,7 +92,7 @@ The hole course was build up with Components based on _ccm_ technology.
 
 Short video that shows the first time we used the realtime team building component in auditorium.
 
-Link: [https://akless.github.io/akless/resources/se-ws15-teambuild.mp4](https://akless.github.io/akless/resources/se-ws15-teambuild.mp4)
+* [Link](https://akless.github.io/akless/resources/se-ws15-teambuild.mp4)
 
 The video from 2015 shows an old version of the team building component. You find the newest version in the [Digital Maker Space](#website-digital-maker-space-dms).
 
@@ -100,4 +100,4 @@ The video from 2015 shows an old version of the team building component. You fin
 
 Master Thesis in Computer Science from André Kless with the title "Eingebettetes kollaboratives E-Learning" (german). The result of the Thesis was the first version of the Client-site Component Model: _ccm_ v1.0.0.
 
-Link: [https://drive.google.com/file/d/0B6z-kFS_v5agYnRhUXZpaHBNajA/view?usp=sharing](https://drive.google.com/file/d/0B6z-kFS_v5agYnRhUXZpaHBNajA/view?usp=sharing)
+* [Link](https://drive.google.com/file/d/0B6z-kFS_v5agYnRhUXZpaHBNajA/view?usp=sharing)
