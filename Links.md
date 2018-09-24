@@ -29,11 +29,19 @@ Link: [https://akless.github.io/akless/resources/quiz-build.mp4](https://akless.
 
 You find the newest version of the quiz Component in the _Digital Maker Space_.
 
+### [VIDEO] Demo of Cross-Platform Real-Time Collaboration
+
+Short video that shows a demo of kanban board component. The same kanban board app is embedded in two different Learning Platforms (ILIAS-based LEA platform and OpenOLAT) and changes are visible in realtime in both platforms.
+
+Link: [https://akless.github.io/akless/resources/kanban-board.mp4](https://akless.github.io/akless/resources/kanban-board.mp4)
+
+The video from 2017 shows an old version of the kanban board component. You find the newest version in the _Digital Maker Space_.
+
 ## 2015
 
 ### [VIDEO] Realtime Team Building in Auditorium
 
-Short video that shows the first time we used the realtime team building component in auditorium with hundreds of students.
+Short video that shows the first time we used the realtime team building component in auditorium.
 
 Link: [https://akless.github.io/akless/resources/se-ws15-teambuild.mp4](https://akless.github.io/akless/resources/se-ws15-teambuild.mp4)
 
