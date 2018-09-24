@@ -13,7 +13,7 @@
 
 ### 2017
 
-#### [VIDEO] Exemplary creation of an app from a component via an input mask
+#### [VIDEO] Exemplary Creation of an App from a Component via an Input Mask
 Short video showing the creation of a fill-in-the-blank text and the subsequent embedding in the ILIAS-based LEA learning platform.
 
 Link: [https://akless.github.io/akless/resources/cloze-build.mp4](https://akless.github.io/akless/resources/cloze-build.mp4)
@@ -22,7 +22,7 @@ The video is from 2017 and shows an older version of the input mask. You find th
 
 ### 2015
 
-#### [VIDEO] Team building
+#### [VIDEO] Realtime Team Building in Auditorium
 
 Short video that shows the first time we used the realtime team building component in auditorium with hundreds of students.
 
