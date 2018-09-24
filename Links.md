@@ -14,11 +14,20 @@
 ### 2017
 
 #### [VIDEO] Exemplary Creation of an App from a Component via an Input Mask
+
 Short video showing the creation of a fill-in-the-blank text and the subsequent embedding in the ILIAS-based LEA learning platform.
 
 Link: [https://akless.github.io/akless/resources/cloze-build.mp4](https://akless.github.io/akless/resources/cloze-build.mp4)
 
 The video is from 2017 and shows an older version of the input mask. You find the newest version in the _Digital Maker Space_.
+
+#### [VIDEO] Creation of an Quiz with pure HTML
+
+Short video that shows the creation of a Quiz with pure HTML via Quiz Component.
+
+Link: [https://akless.github.io/akless/resources/quiz-build.mp4](https://akless.github.io/akless/resources/quiz-build.mp4)
+
+You find the newest version of the quiz Component in the _Digital Maker Space_.
 
 ### 2015
 
