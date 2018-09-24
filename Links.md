@@ -17,7 +17,7 @@ Link: (https://ccmjs.github.io/digital-maker-space/)[https://ccmjs.github.io/dig
 
 ### [Video] "Modular Web"
 
-Presentation of _ccm_ technology on Free and Open Source Software Conference (FrOSCon) e.V. in 2017.
+Presentation of _ccm_ technology on Free and Open Source Software Conference in 2017.
 
 Link: (https://youtu.be/kCdsBFbAQqY)[https://youtu.be/kCdsBFbAQqY]
 
@@ -49,7 +49,7 @@ The video from 2017 shows an old version of the kanban board component. You find
 
 ### [Video] "Komponenten für das WWW: Das Client-side Component Model (ccm)"
 
-Presentation of _ccm_ technology on Free and Open Source Software Conference (FrOSCon) e.V. in 2016.
+Presentation of _ccm_ technology on Free and Open Source Software Conference in 2016.
 
 Link: (https://youtu.be/lHGlEF-5iKw)[https://youtu.be/lHGlEF-5iKw]
 
