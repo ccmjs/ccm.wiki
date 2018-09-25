@@ -101,3 +101,5 @@ The video from 2015 shows an old version of the team building component. You fin
 Master Thesis in Computer Science from André Kless with the title "Eingebettetes kollaboratives E-Learning" (german). The result of the Thesis was the first version of the Client-site Component Model: _ccm_ v1.0.0.
 
 * [Link](https://drive.google.com/file/d/0B6z-kFS_v5agYnRhUXZpaHBNajA/view?usp=sharing)
+
+You find the newest version of _ccm_ on [GitHub](https://github.com/ccmjs/ccm).
