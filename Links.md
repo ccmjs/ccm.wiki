@@ -96,7 +96,7 @@ Short video that shows the first time we used the realtime team building compone
 
 The video from 2015 shows an old version of the team building component. You find the newest version in the [Digital Maker Space](#website-digital-maker-space-dms).
 
-### [Master Thesis] Eingebettetes kollaboratives E-Learning
+### [Thesis] Eingebettetes kollaboratives E-Learning
 
 Master Thesis in Computer Science from André Kless with the title "Eingebettetes kollaboratives E-Learning" (german). The result of the Thesis was the first version of the Client-site Component Model: _ccm_ v1.0.0.
 
