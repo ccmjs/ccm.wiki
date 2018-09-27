@@ -3,7 +3,8 @@ There are several possibilities to implement a html-template for a ccm-component
 A common way to implement html-templates in ccm is to include JSON-formatted tag-definitions in a config-file.
 
 ccm.component.js
-`  var component = {
+```javascript
+var component = {
 
     name: 'blank',
 
@@ -60,6 +61,7 @@ ccm.component.js
       };
 
     }
-  };`
+  };
+```
 ## Variant 2
 ## Variant 3
