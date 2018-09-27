@@ -122,7 +122,6 @@ Last but not least there is a way to import html-files in ccm. This variant is a
 
 `ccm.component.js`
 ```javascript
-{
   var component = {
 
     config: {
@@ -144,7 +143,6 @@ Last but not least there is a way to import html-files in ccm. This variant is a
       };
     }
   };
-}
 ```
 
 `tpl.card.html`
