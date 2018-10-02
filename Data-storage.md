@@ -3,48 +3,141 @@ The _ccm_ framework provides a service for component developers for data managem
 
 ### Data Level 1: Local Object
 On the first level the data will be managed in an local object. Than all managed datasets are fugitive data which are gone by leaving the actual opened website.
-> config.js
+
 ```javascript
-    var component = {
+var component = {
 
-        config: {
-            "store": ["ccm.store", { local: 'dataset.json' }]
-        },
+    config: {
+        "store": ["ccm.store", {local: 'dataset.json'}]
+    },
 
+    Instance: function () {
 
-        Instance: function () {
+        /**
+         * own reference for inner functions
+         * @type {Instance}
+         */
+        const self = this;
 
-            /**
-             * own reference for inner functions
-             * @type {Instance}
+        this.start = callback => {
+
+            /*
+             * Gets all data
              */
-            const self = this;
+            const data = self.store.get();
+            console.log(data);
 
-            this.start = callback => {
+            /*
+             * Gets Dataset with key "key"
+             */
+            self.store.get('key', function (value) {
+                console.log(value);
+            });
 
-                /*
-                 * Gets all data
-                 */
-                const data = self.store.get();
-                console.log(data);
-
-                /*
-                 * Gets Dataset with key ""
-                 */
-                self.store.get('key', function(value) {
-                    console.log(value);
-                });
-
-                callback && callback();
-            };
-
-        }
-
-    };
+            callback && callback();
+        };
+    }
+};
+```
+> dataset.json
+```json
+[
+  {
+    "key": 1,
+    "value": {
+      "first_name": "Brok",
+      "last_name": "Kopje"
+    }
+  },
+  {
+    "key": 2,
+    "value": {
+      "first_name": "Raddie",
+      "last_name": "Grout"
+    }
+  },
+  {
+    "key": 3,
+    "value": {
+      "first_name": "Filide",
+      "last_name": "Dalziell"
+    }
+  }
+]
 ```
 
 ### Data Level 2: Client-side Database
 On the second level the data will be managed in a client-side database. Than all managed data is still there after page reload. This is specially interesting for offline functionality.
+
+```javascript
+var component = {
+
+    config: {
+        "store": ["ccm.store", {store: 'data-level-2'}]
+    },
+
+    Instance: function () {
+
+        /**
+         * own reference for inner functions
+         * @type {Instance}
+         */
+        const self = this;
+
+        this.start = callback => {
+
+            /*
+             * Set multiple data
+             */
+
+            self.store.set({
+                "key": 1,
+                "value": {
+                    "first_name": "Brok",
+                    "last_name": "Kopje"
+                }
+            });
+
+            self.store.set({
+                "key": 2,
+                "value": {
+                    "first_name": "Raddie",
+                    "last_name": "Grout"
+                }
+            });
+
+            self.store.set({
+                "key": 3,
+                "value": {
+                    "first_name": "Filide",
+                    "last_name": "Dalziell"
+                }
+            });
+
+            /*
+             * Get all data
+             */
+            const data = self.store.get();
+
+            /*
+             * Iterate through all data
+             */
+            data.forEach(function (element) {
+                console.log(element);
+            });
+
+            /*
+             * Get value of data with key "2"
+             */
+            self.store.get(2, function (value) {
+                console.log(value);
+            });
+
+            callback && callback();
+        };
+    }
+};
+```
 
 ### Data Level 3: Server-side Database
 On the third level the data will be managed in any server-side database of choice. The server must have an _ccm_ compatible interface. Than all managed datasets are stored persistently on a server and they are not bound to a specific client. Different network protocols are possible for communication between client and server. In case of realtime communication with Web Socket as network protocol for a _ccm_ datastore with data level 3, the server informs every active client about changing data sets. Then a _ccm_ component which uses such a datastore can react to this changes. That means mostly to update immediately content in the frontend.
