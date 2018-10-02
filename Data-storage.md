@@ -4,8 +4,7 @@ The _ccm_ framework provides a service for component developers for data managem
 ### Data Level 1: Local Object
 On the first level the data will be managed in an local object. Than all managed datasets are fugitive data which are gone by leaving the actual opened website.
 > config.js
-```javascript```
-{
+```javascript
     var component = {
 
         config: {
@@ -23,8 +22,18 @@ On the first level the data will be managed in an local object. Than all managed
 
             this.start = callback => {
 
+                /*
+                 * Gets all data
+                 */
                 const data = self.store.get();
                 console.log(data);
+
+                /*
+                 * Gets Dataset with key ""
+                 */
+                self.store.get('key', function(value) {
+                    console.log(value);
+                });
 
                 callback && callback();
             };
@@ -32,7 +41,6 @@ On the first level the data will be managed in an local object. Than all managed
         }
 
     };
-}
 ```
 
 ### Data Level 2: Client-side Database
