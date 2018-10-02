@@ -157,3 +157,89 @@ var component = {
 
 ### Data Level 3: Server-side Database
 On the third level the data will be managed in any server-side database of choice. The server must have an _ccm_ compatible interface. Than all managed datasets are stored persistently on a server and they are not bound to a specific client. Different network protocols are possible for communication between client and server. In case of realtime communication with Web Socket as network protocol for a _ccm_ datastore with data level 3, the server informs every active client about changing data sets. Then a _ccm_ component which uses such a datastore can react to this changes. That means mostly to update immediately content in the frontend.
+
+```javascript
+var component = {
+
+    config: {
+        "store": ["ccm.store", {store: 'data-level-3', url: ''http://path/to/server/interface}]
+    },
+
+    Instance: function () {
+
+        /**
+         * own reference for inner functions
+         * @type {Instance}
+         */
+        const self = this;
+
+        this.start = callback => {
+
+            /*
+             * Set multiple data
+             */
+
+            self.store.set({
+                "key": 1,
+                "value": {
+                    "first_name": "Brok",
+                    "last_name": "Kopje"
+                }
+            });
+
+            self.store.set({
+                "key": 2,
+                "value": {
+                    "first_name": "Raddie",
+                    "last_name": "Grout"
+                }
+            });
+
+            self.store.set({
+                "key": 3,
+                "value": {
+                    "first_name": "Filide",
+                    "last_name": "Dalziell"
+                }
+            });
+
+            /*
+             * Get all data
+             */
+            const data = self.store.get();
+
+            /*
+             * Iterate through all data
+             */
+            data.forEach(function (element) {
+                console.log(element);
+            });
+
+            /*
+             * Get value of data with key "2"
+             */
+            self.store.get(2, function (value) {
+                console.log(value);
+            });
+
+            /*
+             * Update dataset with key "2" and values given
+             */
+            self.store.set({
+                "key": 2,
+                "value": {
+                    "first_name": "Elicia",
+                    "last_name": "Giorgini"
+                }
+            });
+
+            /*
+             * Deletes dataset with key "2"
+             */
+            self.store.del(2);
+
+            callback && callback();
+        };
+    }
+};
+```
