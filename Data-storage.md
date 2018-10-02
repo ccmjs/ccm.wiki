@@ -133,6 +133,22 @@ var component = {
                 console.log(value);
             });
 
+            /*
+             * Update dataset with key "2" and values given
+             */
+            self.store.set({
+                "key": 2,
+                "value": {
+                    "first_name": "Elicia",
+                    "last_name": "Giorgini"
+                }
+            });
+
+            /*
+             * Deletes dataset with key "2"
+             */
+            self.store.del(2);
+
             callback && callback();
         };
     }
