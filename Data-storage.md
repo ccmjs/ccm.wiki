@@ -3,6 +3,37 @@ The _ccm_ framework provides a service for component developers for data managem
 
 ### Data Level 1: Local Object
 On the first level the data will be managed in an local object. Than all managed datasets are fugitive data which are gone by leaving the actual opened website.
+> config.js
+```javascript```
+{
+    var component = {
+
+        config: {
+            "store": ["ccm.store", { local: 'dataset.json' }]
+        },
+
+
+        Instance: function () {
+
+            /**
+             * own reference for inner functions
+             * @type {Instance}
+             */
+            const self = this;
+
+            this.start = callback => {
+
+                const data = self.store.get();
+                console.log(data);
+
+                callback && callback();
+            };
+
+        }
+
+    };
+}
+```
 
 ### Data Level 2: Client-side Database
 On the second level the data will be managed in a client-side database. Than all managed data is still there after page reload. This is specially interesting for offline functionality.
