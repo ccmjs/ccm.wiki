@@ -162,7 +162,7 @@ On the third level the data will be managed in any server-side database of choic
 var component = {
 
     config: {
-        "store": ["ccm.store", {store: 'data-level-3', url: ''http://path/to/server/interface}]
+        "store": ["ccm.store", {store: 'data-level-3', url: 'http://path/to/server/interface'}]
     },
 
     Instance: function () {
