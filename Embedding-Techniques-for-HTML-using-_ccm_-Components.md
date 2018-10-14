@@ -1,4 +1,3 @@
-# Embedding Techniques for HTML using _ccm_ Components
 How to load remote content into your web app? How to embed HMTL using _ccm_ Components. 
 
 There are several ways to embed HMTL using _ccm_ Components:
