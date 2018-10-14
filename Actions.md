@@ -26,7 +26,7 @@ In detail:
         {
           "title": "Menu Item A",
           "content": "Content of menu entry A",
-          "actions": [ [ "fun", "A" ], [ "fun", "A" ] ]
+          "actions": [ [ "fun", "A1" ], [ "fun", "A2" ] ]
         },
         {
           "title": "Menu Item B",
