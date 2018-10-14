@@ -1,16 +1,19 @@
 # _ccm_ Actions
 The JSON format does not allow functions. Therefore, we had to look for a workaround, to get functions included into JSON structures. There a two main ways to include functions into JSON data structures:
-* use placeholders, e.g. %function_name%
-* use _ccm_ actions, e.g. [ "ccm.get", "path" ]
-* use name of global function, e.g. [ "function_name", "parameters" ]
+1. use placeholders, e.g. %function_name%
+1. use _ccm_ actions, e.g. [ "ccm.get", "path" ]
+1. use name of global function, e.g. [ "function_name", "parameters" ]
 
 In detail:
 
-## 1. use placeholders
+## 1. Placeholders
 
-## 2. use _ccm_ actions
+## 2. _ccm_ Actions
+_ccm_ Actions are:
+1. [ "ccm.get", "path" ]
+1. [ "ccm.load", "path" ]
 
-## 3. use name of global function
+## 3. Global Functions
 ```
 <script>
 
