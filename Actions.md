@@ -6,11 +6,11 @@ The JSON format does not allow functions. Therefore, we had to look for a workar
 
 In detail:
 
-## use placeholders
+## 1. use placeholders
 
-## use _ccm_ actions
+## 2. use _ccm_ actions
 
-## use name of global function
+## 3. use name of global function
 ```
 <script>
 
