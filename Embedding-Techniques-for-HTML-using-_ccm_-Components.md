@@ -9,7 +9,7 @@ There are several ways to embed HMTL using _ccm_ Components:
 
 In detail:
 
-## via HTML tags
+## 1. HTML tags
 ```
 <script src="https://ccmjs.github.io/akless-components/menu/versions/ccm.menu-2.4.0.js"></script>
 <ccm-menu-2-4-0 key='["ccm.get","https://ccmjs.github.io/akless-components/menu/resources/configs.js","demo"]'></ccm-menu-2-4-0>
@@ -26,7 +26,7 @@ In detail:
 </ccm-content>
 
 ```
-## via content und JavaScript loading HTML
+## 2. Using _ccm.content.js_ und JavaScript loading HTML
 ```
 <body>
 <script src="https://ccmjs.github.io/akless-components/content/ccm.content.js"></script>
@@ -35,7 +35,7 @@ In detail:
 </script>
 
 ```
-## via content und remote config
+## 3. Using _ccm.content.js_ und remote config
 ```
 <script src="https://ccmjs.github.io/akless-components/content/ccm.content.js"></script>
 <ccm-content key='["ccm.get","https://kaul.inf.h-brs.de/data/2017/se1/json/configs.js", "le04"]'></ccm-content>
