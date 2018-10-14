@@ -19,7 +19,7 @@ In detail:
 <script src="https://ccmjs.github.io/akless-components/content/ccm.content.js"></script>
 <ccm-content inner='[ "ccm.load", "//kaul.inf.h-brs.de/data/2017/se1/le03.html" ]'></ccm-content>
 ```
-or as nested Attribut:
+or as nested HTML tag, which is interpreted by _ccm_ as attribute definition:
 ```html
 <script src="https://ccmjs.github.io/akless-components/content/ccm.content.js"></script>
 <ccm-content>
