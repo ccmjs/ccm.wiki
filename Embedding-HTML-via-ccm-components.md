@@ -13,13 +13,14 @@ In detail:
 <script src="https://ccmjs.github.io/akless-components/menu/versions/ccm.menu-2.4.0.js"></script>
 <ccm-menu-2-4-0 key='["ccm.get","https://ccmjs.github.io/akless-components/menu/resources/configs.js","demo"]'></ccm-menu-2-4-0>
 ```
-## 2. via content and HTML import (attention: JSON-Format with Double Quotes used in HTML attributes)
+## 2. via content and HTML import
+**Attention**: JSON-Format with Double Quotes required as values of HTML attributes
 ```html
 <script src="https://ccmjs.github.io/akless-components/content/ccm.content.js"></script>
 <ccm-content inner='[ "ccm.load", "//kaul.inf.h-brs.de/data/2017/se1/le03.html" ]'></ccm-content>
-
-// or as nested Attribut:
-
+```
+or as nested Attribut:
+```html
 <script src="https://ccmjs.github.io/akless-components/content/ccm.content.js"></script>
 <ccm-content>
   <ccm-load-inner src="https://kaul.inf.h-brs.de/data/2017/se1/le00.html"></ccm-load-inner>
