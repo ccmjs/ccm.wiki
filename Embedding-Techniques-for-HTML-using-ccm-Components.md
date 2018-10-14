@@ -1,4 +1,4 @@
-How to load remote content into your web app? How to embed HMTL using _ccm_ Components: 
+How to load remote content into your web app? How to embed HMTL using _ccm_ Components? 
 
 Here are some ways to embed HMTL using _ccm_ components:
 1. via HTML tags
