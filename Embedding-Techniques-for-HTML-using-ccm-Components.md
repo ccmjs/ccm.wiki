@@ -9,12 +9,12 @@ Here are some ways to embed HMTL using _ccm_ components:
 In detail:
 
 ## 1. HTML tags
-```
+```html
 <script src="https://ccmjs.github.io/akless-components/menu/versions/ccm.menu-2.4.0.js"></script>
 <ccm-menu-2-4-0 key='["ccm.get","https://ccmjs.github.io/akless-components/menu/resources/configs.js","demo"]'></ccm-menu-2-4-0>
 ```
 ## 2. via content und HTML import (attention: JSON-Format with Double Quotes used in HTML attributes)
-```
+```html
 <script src="https://ccmjs.github.io/akless-components/content/ccm.content.js"></script>
 <ccm-content inner='[ "ccm.load", "//kaul.inf.h-brs.de/data/2017/se1/le03.html" ]'></ccm-content>
 
@@ -24,19 +24,17 @@ In detail:
 <ccm-content>
   <ccm-load-inner src="https://kaul.inf.h-brs.de/data/2017/se1/le00.html"></ccm-load-inner>
 </ccm-content>
-
 ```
 ## 3. Using _ccm.content.js_ und JavaScript loading HTML
-```
+```html
 <body>
 <script src="https://ccmjs.github.io/ccm/ccm.js"></script>
 <script>
   ccm.start( 'https://ccmjs.github.io/akless-components/content/ccm.content.js', { root: document.body, inner: [ 'ccm.load', 'https://kaul.inf.h-brs.de/data/2017/se1/le00.html' ] } );
 </script>
-
 ```
 ## 4. Using _ccm.content.js_ und remote config
-```
+```html
 <script src="https://ccmjs.github.io/akless-components/content/ccm.content.js"></script>
 <ccm-content key='["ccm.get","https://kaul.inf.h-brs.de/data/2017/se1/json/configs.js", "demo"]'></ccm-content>
 ```
