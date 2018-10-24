@@ -12,8 +12,14 @@ To perform the specified function call, the _ccm_ Action Data simply has to be p
 
 `[ function_name, param1, param2, ... ]`
 
-# Example
+# Examples
 
 ```js
 [ "alert", "Hello, World!" ]
+```
+
+```js
+function add( a, b ) { return a + b; }
+const result = ccm.helper.action( [ "add", 1, 2 ] );
+console.log( result );  // Result in the browser console: 3
 ```
