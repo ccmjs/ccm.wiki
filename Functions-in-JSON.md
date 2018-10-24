@@ -2,7 +2,7 @@
 
 # Description
 
-The [JSON](https://en.wikipedia.org/wiki/JSON) data format does not allow functions. Therefore, we had to look for a workaround, to get functions included into JSON structures. _ccm_ offers two main ways to include functions into JSON data structures:
+The [JSON](https://en.wikipedia.org/wiki/JSON) data format does not allow [JavaScript](https://en.wikipedia.org/wiki/JavaScript) functions. Therefore, we had to look for a workaround, to get functions included into JSON structures. _ccm_ offers two main ways to include functions into JSON data structures:
 
 1. via placeholders in [_ccm_ HTML Data](ccm-HTML-Data), e.g. `%function_name%`
 2. via [_ccm_ Actions Data](ccm-Action-Data), e.g. `[ "ccm.load", "path" ]`
