@@ -1,6 +1,5 @@
 # _ccm_ Actions
 
-_ccm_ Actions are an alternative way to reference a function. Functions 
 The JSON format does not allow functions. Therefore, we had to look for a workaround, to get functions included into JSON structures. There are two main ways to include functions into JSON data structures:
 1. use placeholders, e.g. `%function_name%`
 2. use _ccm_ actions, e.g. `[ "ccm.load", "path" ]`
