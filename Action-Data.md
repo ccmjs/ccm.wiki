@@ -25,6 +25,9 @@ console.log( result );  // Result in the browser console: 3
 ```
 
 ```js
-const resource = await ccm.helper.action( [ "ccm.load", { "url": "https://ccmjs.github.io/ccm/unit_tests/dummy/data.json", "method": "get" } ] );
+const resource = await ccm.helper.action( [ "ccm.load", {
+  "url": "https://ccmjs.github.io/ccm/unit_tests/dummy/data.json",
+  "method": "get"
+} ] );
 console.log( result );  // Result in the browser console: { "foo": "bar" }
 ```
