@@ -46,8 +46,7 @@ _ccm_ Actions are:
 1. [ "ccm.get", "path" ]
 1. [ "ccm.load", "path" ]
 
-## 3. Global Functions
-```
+```html
 <script>
 
   window.fun = ( param ) => { console.log( param ) };
