@@ -2,11 +2,11 @@
 
 # Description
 
-Via _ccm_ Action Data, function calls can be specified in JSON and can therefore also be stored in databases.
+Via _ccm_ Action Data, function calls can be specified in JSON and can therefore also be stored in databases and sent via network protocols.
 
-_ccm_ Action Data consists of an array that contains the function name as the first element as a string and in the other elements the parameters passed to the function.
+_ccm_ Action Data consists of an array that contains the function name as the first element and in the other elements the parameters which should be passed to the function.
 
-To perform the specified function call, the _ccm_ Action Data simply has to be passed to the help function `ccm.helper.action(action,context)`.
+To perform the specified function call, the _ccm_ Action Data simply has to be passed to the help function [ccm.helper.action](https://github.com/ccmjs/ccm/blob/e5c61273d15b067efeca5dab55e15f062c92e1aa/versions/ccm-18.0.6.js#L1493).
 
 # Syntax
 
