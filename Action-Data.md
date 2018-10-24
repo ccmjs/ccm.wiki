@@ -8,6 +8,8 @@ _ccm_ Action Data consists of an array that contains the function name as the fi
 
 To perform the specified function call, the _ccm_ Action Data simply has to be passed to the help function [ccm.helper.action](https://github.com/ccmjs/ccm/blob/e5c61273d15b067efeca5dab55e15f062c92e1aa/versions/ccm-18.0.6.js#L1493). The return value of the help function is the return value of the performed function call.
 
+The most common case of using _ccm_ Action Data is specifying dependencies to other external resources within the configuration of a _ccm_ instance.
+
 # Syntax
 
 `[ function_name, param1, param2, ... ]`
