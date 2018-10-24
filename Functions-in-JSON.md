@@ -4,8 +4,8 @@
 
 The JSON format does not allow functions. Therefore, we had to look for a workaround, to get functions included into JSON structures. _ccm_ offers two main ways to include functions into JSON data structures:
 
-1. via placeholders in [_ccm_ HTML Data](#ccm-html-data), e.g. `%function_name%`
-2. use [_ccm_ Actions Data](#ccm-action-data), e.g. `[ "ccm.load", "path" ]`
+1. via placeholders in [_ccm_ HTML Data](#ccm-HTML-Data), e.g. `%function_name%`
+2. use [_ccm_ Actions Data](#ccm-Action-Data), e.g. `[ "ccm.load", "path" ]`
 
 In detail:
 
