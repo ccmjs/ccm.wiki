@@ -1,3 +1,5 @@
+> Last updated October 25, 2018 by [akless](https://github.com/akless) - content is up-to-date for *ccm* v18.0.6
+
 # Description
 
 The JSON format does not allow functions. Therefore, we had to look for a workaround, to get functions included into JSON structures. _ccm_ offers two main ways to include functions into JSON data structures:
