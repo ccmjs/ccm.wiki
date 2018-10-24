@@ -20,6 +20,14 @@ The most common case of using _ccm_ Action Data is specifying dependencies to ot
 [ "alert", "Hello, World!" ]
 ```
 
+## Function Inside a Global Namespace
+
+Functions within a global namespace can be addressed by dot notation:
+
+```js
+[ "console.log", "foo" ]
+```
+
 ## Function Call with Return Value
 
 ```js
