@@ -2,7 +2,7 @@
 
 # Description
 
-Via _ccm_ Action Data, function calls can be specified in JSON and can therefore also be stored in databases.
+Via _ccm_ Action Data, function calls can be specified in JSON and can therefore be stored in databases.
 
 _ccm_ Action Data consists of an array that contains the function name as the first element as a string and in the other elements the parameters passed to the function.
 
