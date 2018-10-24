@@ -20,8 +20,6 @@ The most common case of using _ccm_ Action Data is specifying dependencies to ot
 [ "alert", "Hello, World!" ]
 ```
 
-# More Examples
-
 ## Function Call with Return Value
 
 ```js
