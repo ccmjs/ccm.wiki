@@ -20,11 +20,15 @@ The most common case of using _ccm_ Action Data is specifying dependencies to ot
 [ "alert", "Hello, World!" ]
 ```
 
+## Function Call with Return Value
+
 ```js
 function add( a, b ) { return a + b; }
 const result = ccm.helper.action( [ "add", 1, 2 ] );
 console.log( result );  // Result in the browser console: 3
 ```
+
+## Call of a Asynchronous Function
 
 ```js
 const resource = await ccm.helper.action( [ "ccm.load", {
