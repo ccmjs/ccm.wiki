@@ -1,15 +1,15 @@
-# _ccm_ Actions
+# Description
 
-The JSON format does not allow functions. Therefore, we had to look for a workaround, to get functions included into JSON structures. There are two main ways to include functions into JSON data structures:
+The JSON format does not allow functions. Therefore, we had to look for a workaround, to get functions included into JSON structures. _ccm_ offers two main ways to include functions into JSON data structures:
+
 1. use placeholders, e.g. `%function_name%`
-2. use _ccm_ actions, e.g. `[ "ccm.load", "path" ]`
-3. use name of global function, e.g. `[ "function_name", "parameters" ]`
+2. use [_ccm_ Actions Data](#ccm-action-data), e.g. `[ "ccm.load", "path" ]`
 
 In detail:
 
 ## 1. Placeholders
 
-This works with the following help functions: `ccm.helper.html(html,values)` or `ccm.helper.format(data,values)`. Most common use of such placeholders is in HTML templates. For example:
+This works with the following helper functions: `ccm.helper.html(html,values)` or `ccm.helper.format(data,values)`. Most common use of such placeholders is in HTML templates. For example:
 
 ```js
 const html = {
@@ -39,7 +39,7 @@ const button = ccm.helper.html( html, "feedback-btn", "Feedback", () => console.
 document.body.appendChild( button );
 ```
 
-## 2. _ccm_ Actions
+## 2. _ccm_ Action Data
 _ccm_ Actions are:
 1. [ "ccm.get", "path" ]
 1. [ "ccm.load", "path" ]
