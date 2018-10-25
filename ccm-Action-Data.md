@@ -49,7 +49,8 @@ console.log( result );  // Result in the browser console: { "foo": "bar" }
 # Most Common Case of Using
 
 ```js
-const instance_configuration = {
+/** ccm instance configuration */
+const config = {
 
   // dependency to a stylesheet file
   "css": [ "ccm.load", "resources/default.css" ],
@@ -64,10 +65,4 @@ const instance_configuration = {
   "store": [ "ccm.store", "" ]
 
 };
-```
-
-## Register a _ccm_ component
-
-```js
-[ "ccm.component", "component_path" ]`
 ```
