@@ -66,3 +66,32 @@ const config = {
 
 };
 ```
+
+## Set Click Events for Menu Items
+
+```js
+window.fun = ( param ) => { console.log( param ) };
+ccm.start( 'https://ccmjs.github.io/akless-components/menu/versions/ccm.menu-2.4.0.js', {
+  root: document.body,
+  "css": [ "ccm.load", "https://ccmjs.github.io/akless-components/menu/resources/tabs.css" ],
+  "data": {
+    "entries": [
+      {
+        "title": "Menu Item A",
+        "content": "Content of menu entry A",
+        "actions": [ [ "fun", "foo" ], [ "fun", "bar" ] ]
+      },
+      {
+        "title": "Menu Item B",
+        "content": "Content of menu entry B",
+        "actions": [ [ "alert", "Performed action of menu entry B." ] ]
+      },
+      {
+        "title": "Menu Item C",
+        "content": "Content of menu entry C",
+        "actions": [ [ "console.log", "Performed action of menu entry C." ] ]
+      }
+    ]
+  }
+} );
+```
