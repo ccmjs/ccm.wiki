@@ -45,3 +45,29 @@ const resource = await ccm.helper.action( [ "ccm.load", {
 } ] );
 console.log( result );  // Result in the browser console: { "foo": "bar" }
 ```
+
+# Most Common Case of Using
+
+```js
+const instance_configuration = {
+
+  // dependency to a stylesheet file
+  "css": [ "ccm.load", "resources/default.css" ],
+
+  // dependency to a ccm component
+  "menu": [ "ccm.component", "../menu/ccm.menu.js", config ],
+
+  // dependency to a ccm instance and a dataset
+  "user": [ "ccm.instance", "../user/ccm.user.js", [ "ccm.get", "../user/resources/configs.js", "guest" ] ],
+
+  // dependency to a ccm datastore
+  "store": [ "ccm.store", "" ]
+
+};
+```
+
+## Register a _ccm_ component
+
+```js
+[ "ccm.component", "component_path" ]`
+```
