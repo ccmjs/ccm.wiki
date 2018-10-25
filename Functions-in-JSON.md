@@ -46,10 +46,11 @@ document.body.appendChild( button );
 ### In any JSON
 
 ```js
-const obj = ccm.helper.format( {
+const json = {
   "id": "greeting",
   "sayHello": "%fkt%"
-}, {
+};
+const obj = ccm.helper.format( json, {
   fkt: () => console.log( 'Hello, World!' )
 } );
 obj.sayHello();
@@ -58,10 +59,11 @@ obj.sayHello();
 or
 
 ```js
-const obj = ccm.helper.format( {
+const json = {
   "id": "greeting",
   "sayHello": "%%"
-}, () => console.log( 'Hello, World!' ) );
+};
+const obj = ccm.helper.format( json, () => console.log( 'Hello, World!' ) );
 obj.sayHello();
 ```
 
