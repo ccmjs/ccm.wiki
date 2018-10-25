@@ -46,19 +46,21 @@ document.body.appendChild( button );
 ### In any JSON
 
 ```js
-ccm.helper.format( {
+const obj = ccm.helper.format( {
   "sayHello": "%fkt%"
 }, {
   fkt: () => console.log( 'Hello, World!' )
 } );
+obj.sayHello();
 ```
 
 or
 
 ```js
-ccm.helper.format( {
+const obj = ccm.helper.format( {
   "sayHello": "%%"
 }, () => console.log( 'Hello, World!' ) );
+obj.sayHello();
 ```
 
 ## With _ccm_ Action Data
