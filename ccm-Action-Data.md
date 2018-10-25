@@ -71,6 +71,7 @@ const config = {
 
 ```js
 window.fun = param => console.log( param );
+
 ccm.start( 'https://ccmjs.github.io/akless-components/menu/versions/ccm.menu-2.4.0.js', {
   root: document.body,
   "css": [ "ccm.load", "https://ccmjs.github.io/akless-components/menu/resources/tabs.css" ],
