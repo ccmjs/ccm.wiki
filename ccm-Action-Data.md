@@ -56,13 +56,13 @@ const config = {
   "css": [ "ccm.load", "resources/default.css" ],
 
   // dependency to a ccm component
-  "menu": [ "ccm.component", "../menu/ccm.menu.js", config ],
+  "menu": [ "ccm.component", "../menu/ccm.menu.js", config_for_menu ],
 
   // dependency to a ccm instance and a dataset
-  "user": [ "ccm.instance", "../user/ccm.user.js" ],
+  "user": [ "ccm.instance", "../user/ccm.user.js", config_for_user ],
 
   // dependency to a ccm datastore
-  "store": [ "ccm.store", "" ]
+  "store": [ "ccm.store", settings_for_datastore ]
 
 };
 ```
