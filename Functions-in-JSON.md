@@ -47,6 +47,7 @@ document.body.appendChild( button );
 
 ```js
 const obj = ccm.helper.format( {
+  "id": "greeting",
   "sayHello": "%fkt%"
 }, {
   fkt: () => console.log( 'Hello, World!' )
@@ -58,6 +59,7 @@ or
 
 ```js
 const obj = ccm.helper.format( {
+  "id": "greeting",
   "sayHello": "%%"
 }, () => console.log( 'Hello, World!' ) );
 obj.sayHello();
