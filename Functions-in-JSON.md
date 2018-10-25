@@ -11,7 +11,7 @@ In detail:
 
 ## 1. Placeholders
 
-This works with the following helper functions: `ccm.helper.html(html,values)` or `ccm.helper.format(data,values)`. Most common use of such placeholders is in HTML templates. For example:
+This works with the following helper functions [ccm.helper.html](https://github.com/ccmjs/ccm/blob/e5c61273d15b067efeca5dab55e15f062c92e1aa/versions/ccm-18.0.6.js#L2181) and [ccm.helper.format](https://github.com/ccmjs/ccm/blob/e5c61273d15b067efeca5dab55e15f062c92e1aa/versions/ccm-18.0.6.js#L1881). Most common use of such placeholders is in HTML templates. For example:
 
 ```js
 const html = {
