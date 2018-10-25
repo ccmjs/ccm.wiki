@@ -46,7 +46,7 @@ const resource = await ccm.helper.action( [ "ccm.load", {
 console.log( result );  // Result in the browser console: { "foo": "bar" }
 ```
 
-# Most Common Case of Using
+## Setting of _ccm_ Dependencies
 
 ```js
 /** ccm instance configuration */
@@ -59,7 +59,7 @@ const config = {
   "menu": [ "ccm.component", "../menu/ccm.menu.js", config ],
 
   // dependency to a ccm instance and a dataset
-  "user": [ "ccm.instance", "../user/ccm.user.js", [ "ccm.get", "../user/resources/configs.js", "guest" ] ],
+  "user": [ "ccm.instance", "../user/ccm.user.js" ],
 
   // dependency to a ccm datastore
   "store": [ "ccm.store", "" ]
