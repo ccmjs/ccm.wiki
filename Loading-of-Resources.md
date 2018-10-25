@@ -1,4 +1,4 @@
-> Last updated May 31, 2018 by [akless](https://github.com/akless) - content is up-to-date for *ccm* v16.6.1
+> content is up-to-date for *ccm* v16.6.1
 
 # Table Of Contents
 
