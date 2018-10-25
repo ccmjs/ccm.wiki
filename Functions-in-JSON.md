@@ -4,12 +4,14 @@
 
 The [JSON](https://en.wikipedia.org/wiki/JSON) data format does not allow [JavaScript](https://en.wikipedia.org/wiki/JavaScript) functions. Therefore, we had to look for a workaround, to get functions included into JSON structures. _ccm_ offers two main ways to include functions into JSON data structures:
 
-1. via placeholders, e.g. `%function_name%`
-2. via [_ccm_ Actions Data](ccm-Action-Data), e.g. `[ "ccm.load", "path" ]`
+1. with placeholders, e.g. `%function_name%`
+2. with [_ccm_ Actions Data](ccm-Action-Data), e.g. `[ "ccm.load", "path" ]`
 
 # Examples
 
-## With Placeholders
+## With Placeholders 
+
+### In HTML Templates
 
 This works with the following helper functions [ccm.helper.html](https://github.com/ccmjs/ccm/blob/e5c61273d15b067efeca5dab55e15f062c92e1aa/versions/ccm-18.0.6.js#L2181) and [ccm.helper.format](https://github.com/ccmjs/ccm/blob/e5c61273d15b067efeca5dab55e15f062c92e1aa/versions/ccm-18.0.6.js#L1881). Most common use of such placeholders is in [_ccm_ HTML Data](ccm-HTML-Data) for HTML templates:
 
@@ -40,6 +42,8 @@ const html = {
 const button = ccm.helper.html( html, "feedback-btn", "Feedback", () => console.log( 'Thanks for Feedback!' ) );
 document.body.appendChild( button );
 ```
+
+### In any JSON
 
 Regardless of HTML templates, placeholders can also be replaced by functions for any JSON.
 
