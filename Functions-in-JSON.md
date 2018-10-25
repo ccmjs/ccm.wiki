@@ -7,8 +7,6 @@ The [JSON](https://en.wikipedia.org/wiki/JSON) data format does not allow [JavaS
 1. via placeholders, e.g. `%function_name%`
 2. via [_ccm_ Actions Data](ccm-Action-Data), e.g. `[ "ccm.load", "path" ]`
 
-In detail:
-
 # Examples
 
 ## With Placeholders
