@@ -67,7 +67,7 @@ const config = {
 };
 ```
 
-## Set Click Events for Menu Items
+## Set Click Actions for Menu Items
 
 ```js
 window.fun = param => console.log( param );
