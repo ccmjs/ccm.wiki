@@ -9,7 +9,9 @@ The [JSON](https://en.wikipedia.org/wiki/JSON) data format does not allow [JavaS
 
 In detail:
 
-## 1. Placeholders
+# Examples
+
+## Via Placeholders
 
 This works with the following helper functions [ccm.helper.html](https://github.com/ccmjs/ccm/blob/e5c61273d15b067efeca5dab55e15f062c92e1aa/versions/ccm-18.0.6.js#L2181) and [ccm.helper.format](https://github.com/ccmjs/ccm/blob/e5c61273d15b067efeca5dab55e15f062c92e1aa/versions/ccm-18.0.6.js#L1881). Most common use of such placeholders is in HTML templates. For example:
 
@@ -41,7 +43,7 @@ const button = ccm.helper.html( html, "feedback-btn", "Feedback", () => console.
 document.body.appendChild( button );
 ```
 
-## 2. _ccm_ Action Data
+## Via _ccm_ Action Data
 _ccm_ Actions are:
 1. [ "ccm.get", "path" ]
 1. [ "ccm.load", "path" ]
