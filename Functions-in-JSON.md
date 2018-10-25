@@ -11,7 +11,7 @@ The [JSON](https://en.wikipedia.org/wiki/JSON) data format does not allow [JavaS
 
 ## With Placeholders
 
-This works with the following helper functions [ccm.helper.html](https://github.com/ccmjs/ccm/blob/e5c61273d15b067efeca5dab55e15f062c92e1aa/versions/ccm-18.0.6.js#L2181) and [ccm.helper.format](https://github.com/ccmjs/ccm/blob/e5c61273d15b067efeca5dab55e15f062c92e1aa/versions/ccm-18.0.6.js#L1881). Most common use of such placeholders is in _ccm_ HTML data for HTML templates:
+This works with the following helper functions [ccm.helper.html](https://github.com/ccmjs/ccm/blob/e5c61273d15b067efeca5dab55e15f062c92e1aa/versions/ccm-18.0.6.js#L2181) and [ccm.helper.format](https://github.com/ccmjs/ccm/blob/e5c61273d15b067efeca5dab55e15f062c92e1aa/versions/ccm-18.0.6.js#L1881). Most common use of such placeholders is in [_ccm_ HTML Data](ccm-HTML-Data) for HTML templates:
 
 ```js
 const html = {
@@ -21,9 +21,9 @@ const html = {
   "onclick": "%click%"
 }
 const button = ccm.helper.html( html, {
-  "id": "feedback-btn",
-  "caption": "Feedback",
-  "click": () => console.log( 'Thanks for Feedback!' )
+  id: 'feedback-btn',
+  caption: 'Feedback',
+  click: () => console.log( 'Thanks for Feedback!' )
 } );
 document.body.appendChild( button );
 ```
@@ -39,6 +39,18 @@ const html = {
 }
 const button = ccm.helper.html( html, "feedback-btn", "Feedback", () => console.log( 'Thanks for Feedback!' ) );
 document.body.appendChild( button );
+```
+
+Regardless of HTML templates, placeholders can also be replaced by functions for any JSON.
+
+```js
+ccm.helper.format( { "sayHello": "%fkt%" }, { fkt: () => console.log( 'Hello, World!' ) } );
+```
+
+or
+
+```js
+ccm.helper.format( { "sayHello": "%%" }, () => console.log( 'Hello, World!' ) );
 ```
 
 ## With _ccm_ Action Data
