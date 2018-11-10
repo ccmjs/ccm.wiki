@@ -43,14 +43,14 @@ const resource = await ccm.helper.action( [ "ccm.load", {
   "url": "https://ccmjs.github.io/ccm/unit_tests/dummy/data.json",
   "method": "get"
 } ] );
-console.log( result );  // Result in the browser console: { "foo": "bar" }
+console.log( resource );  // Result in the browser console: { "foo": "bar" }
 ```
 
 ## Remote Procedure Call (RPC)
 Asynchronous Call of a JavaScript function from a JavaScript file on a remote server:
 
 ```js
-const resource = await ccm.helper.action( [ "ccm.load", {
+const result = await ccm.helper.action( [ "ccm.load", {
   "url": "https://ccmjs.github.io/ccm/unit_tests/dummy/hello_world.js",
   "type": "module",
   "import": "hello_world"
