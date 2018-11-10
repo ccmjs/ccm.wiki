@@ -54,15 +54,15 @@ const result = await ccm.helper.action( [ "ccm.load", {
   "url": "https://ccmjs.github.io/ccm/unit_tests/dummy/hello_world.js",
   "type": "module",
   "import": "hello_world"
-}, "You" ] );
+} ] );
 console.log( result );  // Result in the browser console: "Hello World and You"
 ```
 
 `hello_world.js`
 
 ```js
-export function hello_world( param ) {
-  return "Hello World and " + param;
+export function hello_world() {
+  return "Hello World";
 }
 ```
 
