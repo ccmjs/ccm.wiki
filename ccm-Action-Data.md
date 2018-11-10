@@ -51,7 +51,7 @@ Call a JavaScript function from a JavaScript file on a remote server:
 
 ```js
 const resource = await ccm.helper.action( [ "ccm.load", {
-  "url": "https://ccmjs.github.io/mkaul-components/clock/resources/hello_world.js",
+  "url": "https://ccmjs.github.io/ccm/unit_tests/dummy/hello_world.js",
   "type": "module",
   "import": "hello_world"
 }, "You" ] );
