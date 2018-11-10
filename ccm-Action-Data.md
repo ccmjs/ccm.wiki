@@ -46,6 +46,27 @@ const resource = await ccm.helper.action( [ "ccm.load", {
 console.log( result );  // Result in the browser console: { "foo": "bar" }
 ```
 
+## Remote Procedure Call (RPC)
+Call a JavaScript function from a JavaScript file on a remote server:
+
+```js
+const resource = await ccm.helper.action( [ "ccm.load", {
+  "url": "https://ccmjs.github.io/mkaul-components/clock/resources/hello_world.js",
+  "type": "module",
+  "import": "hello_world"
+}, "You" ] );
+console.log( result );  // Result in the browser console: "Hello World and You"
+```
+
+`hello_world.js`
+
+```js
+export function hello_world( param ) {
+  return "Hello World and " + param;
+}
+```
+
+
 ## Setting of _ccm_ Dependencies
 
 ```js
