@@ -36,7 +36,7 @@ const result = ccm.helper.action( [ "add", 1, 2 ] );
 console.log( result );  // Result in the browser console: 3
 ```
 
-## Call of a Asynchronous Function
+## Load remote JSON data 
 
 ```js
 const resource = await ccm.helper.action( [ "ccm.load", {
@@ -46,7 +46,7 @@ const resource = await ccm.helper.action( [ "ccm.load", {
 console.log( result );  // Result in the browser console: { "foo": "bar" }
 ```
 
-## Remote Procedure Call (RPC)
+## Remote Procedure Call (RPC): Call asynchronous remote JavaScript function 
 Call a JavaScript function from a JavaScript file on a remote server:
 
 ```js
