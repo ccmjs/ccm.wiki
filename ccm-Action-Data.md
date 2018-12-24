@@ -46,8 +46,8 @@ const resource = await ccm.helper.action( [ "ccm.load", {
 console.log( resource );  // Result in the browser console: { "foo": "bar" }
 ```
 
-## Remote Procedure Call (RPC)
-Asynchronous Call of a JavaScript function from a JavaScript file on a remote server:
+## ES6 module import
+Import ES6 module from a JavaScript file on a remote server and call a JavaScript function asynchronously:
 
 ```js
 const result = await ccm.helper.action( [ "ccm.load", {
@@ -55,11 +55,10 @@ const result = await ccm.helper.action( [ "ccm.load", {
   "type": "module",
   "import": "hello_world"
 } ] );
-console.log( result );  // Result in the browser console: "Hello World and You"
+console.log( result );  // Result in the browser console: "Hello World"
 ```
 
-`hello_world.js`
-
+`hello_world.js` on another server (CORS allowed)
 ```js
 export function hello_world() {
   return "Hello World";
