@@ -20,6 +20,12 @@ Presentation of _ccm_ technology for master students in computer science (german
 * [Video](https://youtu.be/2fUwoH-fRMs)
 * [Slides](https://docs.google.com/presentation/d/e/2PACX-1vSu2D1YT7TMEyroofODEFTIoQEqu8q6pmD-SnwaYrm-4um0MGhVQYm592H67VxYOe5eJB4TSfUvSUaj/pub?start=false&loop=false&delayms=3000)
 
+### [Mobile Web-App] Business English App
+
+* [Link](https://ccmjs.github.io/work-and-study/be2/)
+
+The hole app was build up with Components based on _ccm_ technology.
+
 ### [Website] Digital Maker Space (DMS)
 
 Place to Publish, Create and Share _ccm_ Components and Modular Apps.
