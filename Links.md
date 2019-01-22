@@ -7,6 +7,12 @@
 
 ## 2018
 
+### [Screencast] DMS Kurzeinführung
+
+A short introduction to the Digital Maker Space (german).
+
+* [Video](https://youtu.be/wwSIXNxQXjs)
+
 ### [Presentation] ccm-Vortrag für Entwickler - WiSe 2018/19
 
 Presentation of _ccm_ technology for master students in computer science (german).
