@@ -7,6 +7,13 @@
 
 ## 2018
 
+### [Presentation] ccm-Vortrag für Entwickler - WiSe 2018/19
+
+Presentation of _ccm_ technology for master students in computer science (german).
+
+* [Video](https://youtu.be/2fUwoH-fRMs)
+* [Slides](https://docs.google.com/presentation/d/e/2PACX-1vSu2D1YT7TMEyroofODEFTIoQEqu8q6pmD-SnwaYrm-4um0MGhVQYm592H67VxYOe5eJB4TSfUvSUaj/pub?start=false&loop=false&delayms=3000)
+
 ### [Website] Digital Maker Space (DMS)
 
 Place to Publish, Create and Share _ccm_ Components and Modular Apps.
@@ -19,7 +26,7 @@ Create Apps interactively out of components.
 
 * [Link](https://tkless.github.io/w2c/components.html)
 
-### [Presentation] ccm-Vortrag für Entwickler
+### [Presentation] ccm-Vortrag für Entwickler - SoSe 2018
 
 Presentation of _ccm_ technology for master students in computer science (german).
 
