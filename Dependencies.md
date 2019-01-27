@@ -24,7 +24,7 @@ config: {
 // start sub component with individual config
 start: async () => {
 	const instance = await this.sub_component.instance( individual_config );
-	...
+	const result = await instance.start();
 }
 ```
 ## Dependent single instance
@@ -33,5 +33,9 @@ Declare a instance dependency inside the config of a master component as follows
 config: {
   sub_component: [ "ccm.instance", "path/to/ccm.sub_component.js", "individual config" ]
   ...
+}
+
+start: async () => {
+	const result = await this.sub_component.start();
 }
 ```
