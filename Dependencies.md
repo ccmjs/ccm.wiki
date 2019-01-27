@@ -8,7 +8,7 @@ Semi-dynamic dependencies should be preferred, because they are solved at start-
 
 # Dynamic Dependencies
 ```javascript
-const instance = await ccm.start( "path/to/ccm.sub_component.js", individual_config );
+const result = await ccm.start( "path/to/ccm.sub_component.js", individual_config );
 ```
 
 # Semi-dynamic Dependencies
