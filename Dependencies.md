@@ -1,7 +1,9 @@
 There are 2 types of resource dependencies:
 * dynamic (at run-time)
 * semi-dynamic (at run-time, but only at start-up time) 
+
 So far, there is **no static** dependency management. All resource dependencies are managed at run-time. 
+
 Semi-dynamic dependencies should be preferred, because they are solved at start-up time in the init phase of the component life-cycle.
 
 # Dynamic Dependencies
