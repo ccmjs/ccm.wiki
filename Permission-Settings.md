@@ -1,4 +1,3 @@
-# Permission Settings
 To protect datasets to be read, manipulated or deleted by not authorized persons, each dataset can be appended by persmission settings. There are seperate persmissions for each CRUD-operation (_get_, _set_ and/or _del_). To make authentifikation easy, there can be multiple login-methods configured.
 ## Basic Structure
 By appending the following basic structure to _each_ dataset that should be protected the permissions are set:
