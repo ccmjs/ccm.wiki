@@ -5,6 +5,14 @@
 
 # Materials to _ccm_
 
+## 2019
+
+### [Screencast] Realtime Collaboration across different Platforms
+
+Short video (25sec, muted) showing the cross-platform realtime collaboration between two different learning platforms and a mobile web app using the example of a live survey.
+
+* [Video](https://akless.github.io/akless/resources/cross-platform-realtime-collaboration.mp4)
+
 ## 2018
 
 ### [Screencast] DMS Kurzeinführung
