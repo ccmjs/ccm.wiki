@@ -30,9 +30,9 @@ In some cases multiple groups should be added to a operation for setting permiss
     ]
 }
 ```
-In this example the group `abc` gets persmission for getting data. The groups `abc` _and_ `xyz` is allowed to set (create or update) datasets. Only the current logged in user is allwed to delete the dataset.
+In this example the group `abc` gets persmission for getting data. The groups `abc` _and_ `xyz` is allowed to set (create or update) datasets. Only the current logged in user is allowed to delete the dataset.
 ## Time-Depending Permission
-In some cases permissions are only meaningful depending on the current time. For example persmission should only be granted for a period of time. After this time the permission should be refused. The following code example illustrates the wasy time depending persmissions are set.
+In some cases permissions are only meaningful depending on the current time. For example persmission should only be granted for a period of time. After this time the permission should be refused. The following code example illustrates the ways time depending persmissions are set.
 ```
 “_”: {
     creator: 'john',
