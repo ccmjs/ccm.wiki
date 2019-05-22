@@ -7,6 +7,14 @@
 
 ## 2019
 
+### [Website] LearningApp Marketplace
+
+Create Interactive and Collaborative Content.
+Share in Any Web Content, LMS or as Mobile Web App All Devices.
+Realtime Collaboration Across Any Platform
+
+* [Link](http://work-and-study.info/learningapp-marketplace/)
+
 ### [Screencast] Realtime Collaboration across different Platforms
 
 Short video (25sec, muted) showing the cross-platform realtime collaboration between two different learning platforms and a mobile web app using the example of a live survey.
@@ -39,12 +47,6 @@ The hole app was build up with Components based on _ccm_ technology.
 Place to Publish, Create and Share _ccm_ Components and Modular Apps.
 
 * [Link](https://ccmjs.github.io/digital-maker-space/)
-
-### [Website] Web Component Cloud (W2C)
-
-Create Apps interactively out of components.
-
-* [Link](https://tkless.github.io/w2c/components.html)
 
 ### [Presentation] ccm-Vortrag für Entwickler - SoSe 2018
 
