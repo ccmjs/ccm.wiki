@@ -1,7 +1,6 @@
 * [ccm@LEA](https://lea.hochschule-bonn-rhein-sieg.de/goto.php?target=crs_236796&client_id=db_040811)
 * [ccm@OpenOLAT](https://olat.vcrp.de/url/RepositoryEntry/1559986842)
 * [Bookmarklets](https://akless.github.io/akless/we/bookmarklets.html)
-* [Architekturen für offene Bildungsressourcen](https://docs.google.com/presentation/d/1IOHjsOc-Z2Ts8PzCDapvIhoIkKzpoy3r051kq5zcm5M/edit?usp=sharing)
 
 # Materials to _ccm_
 
