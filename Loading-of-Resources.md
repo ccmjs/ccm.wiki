@@ -161,7 +161,7 @@ catch ( error ) {
 }
 ```
 
-Just look at the `error` variable in the Developer Console to see what other useful information is included.
+Look inside the `error` variable in the Developer Console to see what other useful information is included.
 
 ## Loading of Multiple Resources at Once
 
