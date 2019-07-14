@@ -124,7 +124,7 @@ catch ( error ) {}
 ```
 
 The variable `error` then contains an object with informations about the error.
-The following table shows what information the Error object contains:
+The following table shows what information this object contains:
 
 Property | Description
 ---------|-------------------------------------------------------
