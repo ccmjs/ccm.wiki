@@ -1,4 +1,4 @@
-> content is up-to-date for *ccm* v16.6.1
+> content is up-to-date for *ccm* v22.0.0
 
 # Table Of Contents
 
@@ -7,33 +7,41 @@
 * [Parameter Values](#parameter-values)
 * [Technical Details](#technical-details)
 * [Detailed Explanation](#detailed-explanation)
+  * [Simplest Case: Loading by URL](#simplest-case-Loading-by-URL)
+  * [Loading by Resource Data Object](#loading-by-resource-data-object)
+  * [Result of a ccm.load Call](#result-of-a-ccmload-call)
+  * [Error Handling](#error-handling)
+  * [Loading of Multiple Resources at Once](#loading-of-multiple-resources-at-once)
+  * [Parallel and Serial Loading of Resources](#parallel-and-serial-loading-of-resources)
+  * [Loading of JavaScript](#loading-of-javascript)
+  * [Loading of Data](#loading-of-data)
+  * [Loading a Resource Regardless of its File Extension](#loading-a-resource-regardless-of-its-file-extension)
+  * [Other Aspects](#other-aspects)
 * [More Examples](#more-examples)
 
 # Introduction
 
 The [_ccm_ Framework]() provides a service for asynchronous loading of resources.
 It could be used with the method `ccm.load`.
-With `ccm.load` you can load resources like HTML, CSS, Images, JSON data and JavaScript on-demand and cross-domain.
+With `ccm.load` you can load resources like HTML, CSS, Images, JavaScript, JSON and XML data on-demand and cross-domain.
 On a single `ccm.load` call several resources can be loaded at once.
 It can be flexibly controlled which resources are loaded in serial and which in parallel.
-The results are passed to the `callback`.
+The results are passed as a `Promise`. So you can also use `ccm.load` with `async await`.
 
 # Syntax
 
-`ccm.load( resource1, resource2, ..., resourceX, callback )`
+`ccm.load( resource1, resource2, ..., resourceX )`
 
 # Parameter Values
 
 Parameter                              | Description
 ---------------------------------------|---------------------------------------------------
 `resource1, resource2, ..., resourceX` | The resources to be loaded.
-`callback`                             | Callback when all resources are loaded.
 
 # Technical Details
 
 **Return Value**
-* Result(s) of the `ccm.load` call  
-(only if there were no asynchronous operations)
+* Promise that provides the result(s) of the `ccm.load` call
 
 **JavaScript Version:**
 * ECMAScript 6
@@ -70,47 +78,103 @@ See [here](#loading-of-a-css-file-in-the-head-context), [here](#loading-of-a-css
 
 Here is a list of settings that can be made for loading a resource via such an object:
 
-Property     | Description
--------------|---------------------------------------------------------------------------
-url          | Required. URL of the resource.
-context      | Context in which the resource should be loaded (default is `<head>`).
-method       | HTTP method to use: `'GET'`, `'POST'` or `'JSONP'` (default is `GET`).
-params       | HTTP parameters to send (in the case of a data exchange).
-attr         | HTML attributes to be set for the HTML tag that loads the resource.
-ignore_cache | Ignore any result already cached by *ccm*.
-type         | Resource is loaded as `css`, `image`, `data` or `js` (default is `data`).
+Property | Description
+---------|----------------------------------------------------------------------------------------------------------
+url      | Required. URL of the resource.
+context  | Context in which the resource should be loaded (default is `<head>`).
+method   | HTTP method to use: `'put'`, `'get'`, `'post'`, `'delete'`, `'fetch'` or `'jsonp'` (default is `'post'`).
+params   | HTTP parameters to send (in the case of a data exchange).
+headers  | HTTP headers to be set in the case of a HTTP request.
+attr     | HTML attributes to be set for the HTML tag that loads the resource.
+type     | Resource is loaded as `'css'`, `'data'`, `'html'`, `'image'`, `'js'`, `'module'` or `'xml'`. If not specified, the type is automatically recognized by the file extension. If the file extension is unknown, `'data'` is used by default.
 
 ## Result of a `ccm.load` Call
 
-`ccm.load` returns only a return value if no asynchronous operations have occurred.
-This is only the case if all resources to be loaded were already loaded before and all results come directly from the *ccm* cache.
-In any case, the results are passed to the `callback` as the first parameter.
+`ccm.load` returns a `Promise` that provides the result(s) of the `ccm.load` call.
+
 The following example loads the content `"Hello, <b>World</b>!"` of a HTML file:
 
+**Promise**
 ```js
-const first = ccm.load( 'hello.html', result => {
-  const second = ccm.load( 'hello.html', result => {} );
-} );
+ccm.load( 'hello.html' ).then( result => {} );
 ```
 
-`first` is `undefined` because the HTML content has to be loaded asynchronously.
-`second` is `"Hello, <b>World</b>!"` because the content is already cached.
-In any case `result` contains the expected value.
+**async await**
+```js
+const result = await ccm.load( 'hello.html' );
+```
 
-If loading of at least one resource fails, `ccm.load` will not return a result and the callback will not be called.
+The variable `result` then contains a `DocumentFragment` that contains the loaded HTML.
+
+## Error Handling
+
+If loading of at least one resource fails, the resulting `Promise` will be rejected.
+
+**Promise**
+```js
+ccm.load( 'not_exits.html' ).catch( error => {} );
+```
+
+**async await**
+```js
+try {
+  await ccm.load( 'not_exists.html' );
+}
+catch ( error ) {}
+```
+
+The variable `error` then contains an object with informations about the error.
+The following table shows what information the Error object contains:
+
+Property | Description
+---------|-------------------------------------------------------
+call     | [Action Data](Action-Data) of the original method call
+data     | Object of the XMLHttpRequest
+error    | Error Object of the failed XMLHttpRequest
+resource | Passed Resource Data Object
+
+For example, `call` could be used to re-execute the same method call after a certain wait time:
+
+```js
+try {
+  await ccm.load( 'not_available.html' );
+}
+catch ( error ) {
+  await ccm.helper.sleep( 10000 );        // wait 10s
+  await ccm.helper.action( error.call );  // try again
+}
+```
+
+In case of a XMLHttpRequest the HTTP status code and the response text can be checked via `data` and with `error` you can get the responded error message:
+
+```js
+try {
+  await ccm.load( 'not_available.html' );
+}
+catch ( error ) {
+  if ( error.data.responseText )                           // error with response text?
+    alert( 'Error Repsonse: ' + error.data.responseText )  // => show response text
+  else if ( error.data.status === 404 )                    // not found?
+    alert( error.error.message );                          // => show error message of XMPHttpRequest
+  else
+    alert( 'Something went wrong' );
+}
+```
+
+Just look at the `error` variable in the Developer Console to see what other useful information is included.
 
 ## Loading of Multiple Resources at Once
 
 On a single `ccm.load` call several resources can be loaded at once:
 
 ```js
-ccm.load( 'hello.html', 'style.css', 'image.png', console.log );
+const results = await ccm.load( 'hello.html', 'style.css', 'image.png' );
 ```
 
-When multiple resources are loaded, the `callback` receives an array instead of a single value as the result.
+When multiple resources are loaded, the `Promise` provides an array instead of a single value as the result.
 The array contains the results in the order in which the `ccm.load` parameters were passed.
 
-In this case, the result in the browser console is:  
+In this case, the result in the Developer Console is:  
 `[ "Hello, <b>World</b>!", "style.css", "image.png" ]`.
 
 If loading a resource does not supply anything specific, the default result is the URL of the resource. This applies, for example, when loading CSS and images.
@@ -294,8 +358,6 @@ See [here](#dynamic-loading-of-an-image) and [here](#dynamic-loading-of-javascri
 
 All [Resource Data Object](#loading-by-resource-data-object)s passed to `ccm.load` are cloned to prevent them from being changed externally.
 
-When loading data or loading a CSS file in a specific context, the cache is always ignored.
-
 In a [Resource Data Object](#loading-by-resource-data-object), the reference to a [*ccm* Instance]() can also be passed for the property `context`.
 The resource is then loaded into the instance's [Shadow DOM](https://en.wikipedia.org/wiki/Web_Components#Shadow_DOM).
 
@@ -303,7 +365,7 @@ When a resource is loaded into a specific context, care must be taken that this 
 The chosen context should not be an on-the-fly element or part of it.
 This is required so that the HTML element used to load the resource is evaluated by the browser.
 
-`ccm.load` always works with callbacks and never with "wait x ms and try again". There are therefore no unnecessary waiting times. If a resource is loaded that is already being loaded by another `ccm.load` call, the resource will not be requested again. Instead, it waits and is informed immediately by callback when the resource is successfully loaded.
+(TODO: description of `ccm.load.timeout`)
 
 # More Examples
 
