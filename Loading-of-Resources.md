@@ -128,7 +128,7 @@ The following table shows what information the Error object contains:
 
 Property | Description
 ---------|-------------------------------------------------------
-call     | [Action Data](Action-Data) of the original method call
+call     | [Action Data](ccm-Action-Data) of the original method call
 data     | Object of the XMLHttpRequest
 error    | Error Object of the failed XMLHttpRequest
 resource | Passed Resource Data Object
