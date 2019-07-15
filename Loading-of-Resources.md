@@ -428,7 +428,7 @@ If you want to load the static data from a JSON file cross-domain, the data shou
 ## Loading of a CSS File in the `<head>` Context
 
 ```js
-ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/style.css', console.log );
+const result = await ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/style.css' );
 ```
 
 The CSS rules contained in the CSS file are now active inside the global DOM.
@@ -436,7 +436,7 @@ The CSS rules contained in the CSS file are now active inside the global DOM.
 The `<head>` now contains:  
 `<link rel="stylesheet" type="text/css" href="https://akless.github.io/ccm/unit_tests/dummy/style.css">`
 
-The result in the browser console is the URL of the CSS file:  
+The value of `result` is the URL of the CSS file:
 `https://akless.github.io/ccm/unit_tests/dummy/style.css`
 
 ## Loading of a CSS File in a [Shadow DOM](https://en.wikipedia.org/wiki/Web_Components#Shadow_DOM) Context
