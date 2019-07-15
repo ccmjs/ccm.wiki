@@ -27,6 +27,7 @@
   * [Preloading of an Image](#preloading-of-an-image)
   * [Loading of a JavaScript File](#loading-of-a-javascript-file)
   * [Loading of a JavaScript File with Subresource Integrity](#loading-of-a-javascript-file-with-subresource-integrity)
+  * [Loading of Static JSON through a JavaScript File](#loading-of-static-json-through-a-javascript-file)
 
 # Introduction
 
@@ -509,10 +510,10 @@ The `<head>` now contains:
     crossorigin="anonymous"></script>
 ```
 
-## Loading of Static Data through a JavaScript File
+## Cross-domain Loading of Static JSON through a JavaScript File
 
 ```js
-ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/script.js', console.log );
+const result = await ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/script.js' );
 ```
 
 ```js
@@ -520,7 +521,7 @@ ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/script.js', console.log
 ccm.files[ 'script.js' ] = { foo: 'bar' };
 ```
 
-Result in the browser console: `{ "foo": "bar" }`
+Result: `{ "foo": "bar" }`
 
 ## Loading of Data from a Server Interface with [JSONP](https://en.wikipedia.org/wiki/JSONP)
 
