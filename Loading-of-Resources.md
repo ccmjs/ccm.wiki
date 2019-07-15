@@ -473,23 +473,18 @@ The CSS rules contained in the CSS file are now active inside the [Shadow DOM](h
 await ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/image.png' );
 ```
 
-From the moment the resulting `Promise` is resolved, the loaded image is in the browser cache.
+When the resulting `Promise` is resolved, the loaded image is in the browser cache.
 
 ## Loading of a JavaScript File
 
 This example loads the JavaScript library jQuery v3.2.1.
 
 ```js
-ccm.load( 'https://code.jquery.com/jquery-3.2.1.js', console.log );
+await ccm.load( 'https://code.jquery.com/jquery-3.2.1.js', console.log );
 ```
 
-The code contained in the loaded JavaScript file is executed.
-
-The `<head>` now contains:  
+The code contained in the loaded JavaScript file is now executed and the `<head>` contains:  
 `<script src="https://code.jquery.com/jquery-3.2.1.js"></script>`
-
-The result in the browser console is the URL of the JavaScript file:  
-`https://code.jquery.com/jquery-3.2.1.js`
 
 ## Loading of a JavaScript File with [Subresource Integrity](https://en.wikipedia.org/wiki/Subresource_Integrity)
 
