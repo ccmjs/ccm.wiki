@@ -24,6 +24,7 @@
   * [Loading of a CSS File in the \<head\> Context](#loading-of-a-css-file-in-the-head-context)
   * [Loading of a CSS File in a Shadow DOM Context](#loading-of-a-css-file-in-a-shadow-dom-context)
   * [Loading of a CSS File in the Shadow DOM of a *ccm* Instance](#loading-of-a-css-file-in-the-shadow-dom-of-a-ccm-instance)
+  * [Preloading of an Image](#preloading-of-an-image)
 
 # Introduction
 
