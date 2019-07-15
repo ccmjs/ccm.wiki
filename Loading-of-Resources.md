@@ -19,6 +19,7 @@
   * [Loading a Resource Regardless of its File Extension](#loading-a-resource-regardless-of-its-file-extension)
   * [Other Aspects](#other-aspects)
 * [More Examples](#more-examples)
+  * [Loading the Content of an HTML File with a Relative Path](#loading-the-content-of-an-html-file-with-a-relative-path)
 
 # Introduction
 
