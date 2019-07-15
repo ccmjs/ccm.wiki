@@ -179,6 +179,17 @@ In this case, the result in the Developer Console is:
 
 If loading a resource does not supply anything specific, the default result is the URL of the resource. This applies, for example, when loading CSS and images.
 
+If loading one of the resources fails, the result is still an array. For failed resources, the array will contain the error object instead of the result:
+
+```js
+try {
+  await ccm.load( 'not_exists.html', 'style.css', 'image.png' );
+}
+catch ( error ) {
+  console.log( error );  // [ {error object}, "style.css", "image.png" ]
+}
+```
+
 ## Parallel and Serial Loading of Resources
 
 It can be flexibly controlled which resources are loaded serially and which ones in parallel.
