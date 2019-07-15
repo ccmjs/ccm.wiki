@@ -152,10 +152,10 @@ try {
   await ccm.load( 'not_available.html' );
 }
 catch ( error ) {
-  if ( error.data.responseText )                           // error with response text?
-    alert( 'Error Repsonse: ' + error.data.responseText )  // => show response text
-  else if ( error.data.status === 404 )                    // not found?
-    alert( error.error.message );                          // => show error message of XMPHttpRequest
+  if ( error.data.status === 404 )                          // not found?
+    alert( error.error.message );                           // => show error message of XMPHttpRequest
+  else if ( error.data.responseText )                       // error with response text?
+    alert( 'Error Repsonse: ' + error.data.responseText );  // => show response text
   else
     alert( 'Something went wrong' );
 }
