@@ -22,16 +22,16 @@
   * [Loading the Content of an HTML File with a Relative Path](#loading-the-content-of-an-html-file-with-a-relative-path)
   * [Loading the Content of an JSON File with an Absolute Path](#loading-the-content-of-an-json-file-with-an-absolute-path)
   * [Loading of a CSS File in the \<head\> Context](#loading-of-a-css-file-in-the-head-context)
-  * [Loading of a CSS File in the Shadow DOM of a _ccm_ Instance](#loading-of-a-css-file-in-the-shadow-dom-of-a-ccm-instance)
+  * [Loading of a CSS File in the Shadow DOM of a *ccm* Instance](#loading-of-a-css-file-in-the-shadow-dom-of-a-ccm-instance)
 
 # Introduction
 
-The [_ccm_ Framework]() provides a service for asynchronous loading of resources.
+The [*ccm* Framework]() provides a service for asynchronous loading of resources.
 It could be used with the method `ccm.load`.
 With `ccm.load` you can load resources like HTML, CSS, Images, JavaScript, Modules, JSON and XML data on-demand and cross-domain.
 On a single `ccm.load` call several resources can be loaded at once.
 It can be flexibly controlled which resources are loaded in serial and which in parallel.
-The results are passed as a `Promise`. So you can also use `ccm.load` with `async await`. Everything that can be loaded via `ccm.load` can also be specified as resource dependency like `[ 'ccm.load', ... ]` in configurations for _ccm_-based component instances and is therefore flexibly exchangeable.
+The results are passed as a `Promise`. So you can also use `ccm.load` with `async await`. Everything that can be loaded via `ccm.load` can also be specified as resource dependency like `[ 'ccm.load', ... ]` in configurations for *ccm*-based component instances and is therefore flexibly exchangeable.
 
 # Syntax
 
@@ -451,7 +451,7 @@ ccm.load( {
 
 This time the CSS rules contained in the CSS file are now active inside the [Shadow DOM](https://en.wikipedia.org/wiki/Web_Components#Shadow_DOM) and the `<link>` element is appended to the *shadow-root* of `shadow`.
 
-## Loading of a CSS File in the [Shadow DOM](https://en.wikipedia.org/wiki/Web_Components#Shadow_DOM) of a [*ccm* Instance]()
+## Loading of a CSS File in the [Shadow DOM](https://en.wikipedia.org/wiki/Web_Components#Shadow_DOM) of a *ccm* Instance
 
 ```js
 ccm.instance( 'https://akless.github.io/ccm-components/blank/ccm.blank.js', instance => {
