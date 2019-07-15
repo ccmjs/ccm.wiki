@@ -412,7 +412,7 @@ Result: `document-fragment "Hello, <b>World</b>!"`
 ## Loading the Content of an JSON File with an Absolute Path
 
 ```js
-ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/data.json', console.log );
+const result = await ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/data.json' );
 ```
 
 ```json
@@ -420,7 +420,7 @@ ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/data.json', console.log
 { "foo": "bar" }
 ```
 
-Result in the browser console: `{ "foo": "bar" }`
+Result: `{ "foo": "bar" }`
 
 If you want to load the static data from a JSON file cross-domain, the data should instead be provided via a JavaScript file (see [here](#loading-of-javascript) and [here](#loading-of-static-data-through-a-javascript-file)). Then the static data is loaded with [JSONP](https://en.wikipedia.org/wiki/JSONP) and the HTTP request is not blocked by the [Same-origin Policy (SOP)](https://en.wikipedia.org/wiki/Same-origin_policy) of the browser. [JSONP](https://en.wikipedia.org/wiki/JSONP) is not required if [Cross-origin Resource Sharing (CORS)](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing) is already working.
 
