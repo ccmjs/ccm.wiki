@@ -602,4 +602,4 @@ const result = await ccm.load( 'unit_tests/dummy/note.xml' );
 </note>
 ```
 
-Result: `#document` "<note><foo>bar</foo></note>"
+Result: `#document` "\<note\>\<foo\>bar\</foo\>\</note\>"
