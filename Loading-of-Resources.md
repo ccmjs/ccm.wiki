@@ -377,7 +377,16 @@ When a resource is loaded into a specific context, care must be taken that this 
 The chosen context should not be an on-the-fly element or part of it.
 This is required so that the HTML element used to load the resource is evaluated by the browser.
 
-(TODO: description of `ccm.load.timeout`)
+For loading resources, a timeout can also be set:
+
+```js
+ccm.load.timeout = 10000;  // timeout after 10s
+```
+
+In this case, resources that last longer than 10 seconds would fail. By default, there is no time limit.
+If a result is received after the timeout has expired, a message like this appears in the Developer Console:
+
+`[ccm] loading of https://my.domain/bigdata.php succeeded after timeout (10000ms)`
 
 # More Examples
 
