@@ -27,7 +27,7 @@
   * [Preloading of an Image](#preloading-of-an-image)
   * [Loading of a JavaScript File](#loading-of-a-javascript-file)
   * [Loading of a JavaScript File with Subresource Integrity](#loading-of-a-javascript-file-with-subresource-integrity)
-  * [Loading of Static JSON through a JavaScript File](#loading-of-static-json-through-a-javascript-file)
+  * [Cross-domain Loading of Static JSON through a JavaScript File](#cross-domain-loading-of-static-json-through-a-javascript-file)
 
 # Introduction
 
