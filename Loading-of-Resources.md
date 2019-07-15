@@ -31,6 +31,7 @@
   * [Dynamic Loading of an Image](#dynamic-loading-of-an-image)
   * [Dynamic Loading of JavaScript](#dynamic-loading-of-javascript)
   * [POST Request via Fetch API](#post-request-via-fetch-api)
+  * [Loading of a static XML file](#loading-of-a-static-xml-file)
 
 # Introduction
 
@@ -408,7 +409,7 @@ This is required so that the HTML element used to load the resource is evaluated
 ## Loading the Content of an HTML File with a Relative Path
 
 ```js
-const result = await ccm.load( 'unit_tests/hello.html' );
+const result = await ccm.load( 'unit_tests/dummy/hello.html' );
 ```
 
 ```html
@@ -587,3 +588,18 @@ const result = await ccm.load( {
   }
 } );
 ```
+
+## Loading of a static XML file
+
+```js
+const result = await ccm.load( 'unit_tests/dummy/note.xml' );
+```
+
+```xml
+/* note.xml */
+<note>
+  <foo>bar</foo>
+</note>
+```
+
+Result: `#document` "<note><foo>bar</foo></note>"
