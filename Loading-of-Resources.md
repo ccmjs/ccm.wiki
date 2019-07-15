@@ -455,7 +455,8 @@ This time the CSS rules contained in the CSS file are now active inside the [Sha
 ## Loading of a CSS File in the [Shadow DOM](https://en.wikipedia.org/wiki/Web_Components#Shadow_DOM) of a *ccm* Instance
 
 ```js
-const instance = await ccm.instance( 'https://ccmjs.github.io/akless-components/blank/ccm.blank.js' );
+const instance =
+  await ccm.instance( 'https://ccmjs.github.io/akless-components/blank/ccm.blank.js' );
 
 ccm.load( {
   url: 'https://akless.github.io/ccm/unit_tests/dummy/style.css',
