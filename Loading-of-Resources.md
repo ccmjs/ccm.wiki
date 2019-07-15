@@ -82,7 +82,7 @@ Property | Description
 ---------|----------------------------------------------------------------------------------------------------------
 url      | Required. URL of the resource.
 context  | Context in which the resource should be loaded (default is `<head>`).
-method   | HTTP method to use: `'put'`, `'get'`, `'post'`, `'delete'`, `'fetch'` or `'jsonp'` (default is `'post'`).
+method   | HTTP method to use: `'PUT'`, `'GET'`, `'POST'`, `'DELETE'`, `'fetch'` or `'JSONP'` (default is `'POST'`).
 params   | HTTP parameters to send (in the case of a data exchange).
 headers  | HTTP headers to be set in the case of a HTTP request.
 attr     | HTML attributes to be set for the HTML tag that loads the resource.
@@ -273,7 +273,7 @@ See [here](#loading-of-a-javascript-file), [here](#loading-of-a-javascript-file-
 Data can be loaded via `ccm.load`:
 
 ```js
-ccm.load( 'hello.php', console.log );
+const result = await ccm.load( 'hello.php' );
 ```
 
 ```php
@@ -283,17 +283,17 @@ echo 'Hello, World!';
 ?>
 ```
 
-The example returns as result in the browser console: `"Hello, World!"`
+This example results in: `"Hello, World!"`
 
 A [Resource Data Object](#loading-by-resource-data-object) can be used to specify HTTP parameters to be transmitted:
 
 ```js
-ccm.load( {
+const result = await ccm.load( {
   url: 'echo.php',
   params: {         // sets HTTP parameters
     name: 'John'
   }
-} , console.log );
+} );
 ```
 
 ```php
@@ -303,28 +303,28 @@ echo 'Hello, '.filter_input( INPUT_GET, 'name', FILTER_SANITIZE_STRING );
 ?>
 ```
 
-Result in the browser console: `"Hello, John!"`
+This example results in: `"Hello, John!"`
 
 The [Resource Data Object](#loading-by-resource-data-object) can also be used to specify whether `GET` or `POST` should be used as HTTP method:
 
 ```js
-ccm.load( {
+const result = await ccm.load( {
   url: 'hello.php',
-  method: 'POST'    // sets HTTP method
-} , console.log );
+  method: 'GET'      // sets HTTP method
+} );
 ```
 
-By default, `GET` is used.
+By default, `POST` is used.
 
 [JSONP](https://en.wikipedia.org/wiki/JSONP) can be used for data exchange.
 In this case, it is always a `GET` request.
-[JSONP](https://en.wikipedia.org/wiki/JSONP) is only necessary if the data is to be loaded cross-domain:
+[JSONP](https://en.wikipedia.org/wiki/JSONP) is only necessary if the data has to be loaded cross-domain:
 
 ```js
-ccm.load( {
+const result = await ccm.load( {
   url: 'https://other.domain.com/data.php',
-  method: 'JSONP'   // turns on JSONP
-} , console.log );
+  method: 'JSONP'  // turns on JSONP
+} );
 ```
 
 ```php
@@ -335,9 +335,9 @@ echo $callback.'({"foo":"bar"});';
 ?>
 ```
 
-Result in the browser console: `{ "foo": "bar" }`
+This example results in: `{ "foo": "bar" }`
 
-JSONP is not required if [Cross-origin Resource Sharing (CORS)](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing) is already working.  
+JSONP is not required if [Cross-origin Resource Sharing (CORS)](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing) is already working.
 See [here](#loading-of-data-from-a-server-interface-with-jsonp) for another example of a data exchange.
 
 ## Loading a Resource Regardless of its File Extension
