@@ -292,7 +292,7 @@ ccm.files['script.js']={foo:'bar'};
 const result = await ccm.load( 'script.min.js' );
 ```
 
-See [here](#loading-of-a-javascript-file), [here](#loading-of-a-javascript-file-with-subresource-integrity) and [here](#loading-of-static-data-through-a-javascript-file) for more examples of loading JavaScript.
+See [here](#loading-of-a-javascript-file), [here](#loading-of-a-javascript-file-with-subresource-integrity) and [here](#cross-domain-loading-of-static-json-through-a-javascript-file) for more examples of loading JavaScript.
 
 ## Loading of Data
 
