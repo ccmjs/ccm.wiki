@@ -32,6 +32,8 @@
   * [Dynamic Loading of JavaScript](#dynamic-loading-of-javascript)
   * [POST Request via Fetch API](#post-request-via-fetch-api)
   * [Loading of a static XML file](#loading-of-a-static-xml-file)
+  * [Loading of a Module](#loading-of-a-module)
+  * [Loading of a Function via a Module](#loading-of-a-function-via-a-module)
 
 # Introduction
 
