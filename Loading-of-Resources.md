@@ -364,7 +364,6 @@ echo $callback.'({"foo":"bar"});';
 This example results in: `{ "foo": "bar" }`
 
 JSONP is not required if [Cross-origin Resource Sharing (CORS)](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing) is already working.
-See [here](#loading-of-data-from-a-server-interface-with-jsonp) for another example of a data exchange.
 
 ## Loading a Resource Regardless of its File Extension
 
