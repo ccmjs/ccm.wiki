@@ -605,3 +605,28 @@ const result = await ccm.load( 'unit_tests/dummy/note.xml' );
 Result: `#document` "\<note\>\<foo\>bar\</foo\>\</note\>"
 
 If you want to load the static data from a XML file cross-domain, the data should instead be provided via a JavaScript file (see [here](#loading-of-javascript) and [here](#cross-domain-loading-of-static-json-through-a-javascript-file)). Then the static data is loaded with [JSONP](https://en.wikipedia.org/wiki/JSONP) and the HTTP request is not blocked by the [Same-origin Policy (SOP)](https://en.wikipedia.org/wiki/Same-origin_policy) of the browser. [JSONP](https://en.wikipedia.org/wiki/JSONP) is not required if [Cross-origin Resource Sharing (CORS)](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing) is already working.
+
+## Loading of a Module
+
+```js
+const result = await ccm.load( {
+  url: 'https://ccmjs.github.io/akless-components/modules/helper.js',
+  type: 'module'
+} );
+```
+
+When loading a Module, the result is an object that contains all things that are exported in the Module.
+In this example `result` contains helper functions.
+
+## Loading of a Function via a Module
+
+```js
+const result = await ccm.load( {
+  url: 'https://ccmjs.github.io/akless-components/modules/helper.js',
+  type: 'module',
+  import: 'loadScript'
+} );
+```
+
+The result is the helper function `loadScript` from the loaded Module.
+So in *ccm* it's possible to specify single interchangeable external JavaScript functions as dependencies in the configuration to a *ccm*-based component instance.
