@@ -26,6 +26,7 @@
   * [Loading of a CSS File in the Shadow DOM of a *ccm* Instance](#loading-of-a-css-file-in-the-shadow-dom-of-a-ccm-instance)
   * [Preloading of an Image](#preloading-of-an-image)
   * [Loading of a JavaScript File](#loading-of-a-javascript-file)
+  * [Loading of a JavaScript File with Subresource Integrity](#loading-of-a-javascript-file-with-subresource-integrity)
 
 # Introduction
 
@@ -489,7 +490,7 @@ The code contained in the loaded JavaScript file is now executed and the `<head>
 
 ## Loading of a JavaScript File with [Subresource Integrity](https://en.wikipedia.org/wiki/Subresource_Integrity)
 
-This is an example of setting HTML attributes for the HTML tag that loads a resource.
+This is also an example of setting HTML attributes for the HTML tag that loads a resource.
 
 ```js
 ccm.load( {
