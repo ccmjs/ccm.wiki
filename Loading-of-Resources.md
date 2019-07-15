@@ -470,10 +470,10 @@ The CSS rules contained in the CSS file are now active inside the [Shadow DOM](h
 ## Preloading of an Image
 
 ```js
-ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/image.png', callback );
+await ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/image.png' );
 ```
 
-From the moment the `callback` is called, the loaded image is in the browser cache.
+From the moment the resulting `Promise` is resolved, the loaded image is in the browser cache.
 
 ## Loading of a JavaScript File
 
