@@ -172,7 +172,7 @@ For loading resources, a timeout can be set:
 ccm.load.timeout = 10000;  // timeout after 10s
 ```
 
-In this case, resources that last longer than 10 seconds would fail. By default, there is no time limit.
+In this example, resources that last longer than 10 seconds would fail. By default, there is no time limit.
 If a result is received after the timeout has expired, a message like this appears in the Developer Console:
 
 `[ccm] loading of https://my.domain/bigdata.php succeeded after timeout (10000ms)`
