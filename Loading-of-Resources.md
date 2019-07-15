@@ -27,7 +27,7 @@ It could be used with the method `ccm.load`.
 With `ccm.load` you can load resources like HTML, CSS, Images, JavaScript, Modules, JSON and XML data on-demand and cross-domain.
 On a single `ccm.load` call several resources can be loaded at once.
 It can be flexibly controlled which resources are loaded in serial and which in parallel.
-The results are passed as a `Promise`. So you can also use `ccm.load` with `async await`. Everything that can be loaded via `ccm.load` can also be specified as resource dependency in configurations for _ccm_-based component instances and is therefore flexibly exchangeable.
+The results are passed as a `Promise`. So you can also use `ccm.load` with `async await`. Everything that can be loaded via `ccm.load` can also be specified as resource dependency (`[ 'ccm.load', resource1, resource2, ..., resourceX ]`) in configurations for _ccm_-based component instances and is therefore flexibly exchangeable.
 
 # Syntax
 
