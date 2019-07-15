@@ -87,7 +87,7 @@ method   | HTTP method to use: `'PUT'`, `'GET'`, `'POST'`, `'DELETE'`, `'fetch'`
 params   | HTTP parameters to send (in the case of a data exchange).
 headers  | HTTP headers to be set in the case of a HTTP request.
 attr     | HTML attributes to be set for the HTML tag that loads the resource.
-init     | Init options object. Only relevant when using the [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch) (`method: 'fetch'`).
+init     | `init` object. Only relevant when using the [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch) (`method: 'fetch'`).
 type     | Resource is loaded as `'css'`, `'data'`, `'html'`, `'image'`, `'js'`, `'module'` or `'xml'`. If not specified, the type is automatically recognized by the file extension. If the file extension is unknown, `'data'` is used by default.
 
 ## Result of a `ccm.load` Call
