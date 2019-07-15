@@ -11,6 +11,7 @@
   * [Loading by Resource Data Object](#loading-by-resource-data-object)
   * [Result of a ccm.load Call](#result-of-a-ccmload-call)
   * [Error Handling](#error-handling)
+  * [Loading with Timeout](#loading-with-timeout)
   * [Loading of Multiple Resources at Once](#loading-of-multiple-resources-at-once)
   * [Parallel and Serial Loading of Resources](#parallel-and-serial-loading-of-resources)
   * [Loading of JavaScript](#loading-of-javascript)
@@ -162,6 +163,19 @@ catch ( error ) {
 ```
 
 Watch the `error` variable in the Developer Console to see what other useful data is included.
+
+## Loading with Timeout
+
+For loading resources, a timeout can be set:
+
+```js
+ccm.load.timeout = 10000;  // timeout after 10s
+```
+
+In this case, resources that last longer than 10 seconds would fail. By default, there is no time limit.
+If a result is received after the timeout has expired, a message like this appears in the Developer Console:
+
+`[ccm] loading of https://my.domain/bigdata.php succeeded after timeout (10000ms)`
 
 ## Loading of Multiple Resources at Once
 
@@ -376,17 +390,6 @@ The resource is then loaded into the instance's [Shadow DOM](https://en.wikipedi
 When a resource is loaded into a specific context, care must be taken that this context has DOM contact.
 The chosen context should not be an on-the-fly element or part of it.
 This is required so that the HTML element used to load the resource is evaluated by the browser.
-
-For loading resources, a timeout can also be set:
-
-```js
-ccm.load.timeout = 10000;  // timeout after 10s
-```
-
-In this case, resources that last longer than 10 seconds would fail. By default, there is no time limit.
-If a result is received after the timeout has expired, a message like this appears in the Developer Console:
-
-`[ccm] loading of https://my.domain/bigdata.php succeeded after timeout (10000ms)`
 
 # More Examples
 
