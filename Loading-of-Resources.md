@@ -30,6 +30,7 @@
   * [Cross-domain Loading of Static JSON through a JavaScript File](#cross-domain-loading-of-static-json-through-a-javascript-file)
   * [Dynamic Loading of an Image](#dynamic-loading-of-an-image)
   * [Dynamic Loading of JavaScript](#dynamic-loading-of-javascript)
+  * [POST Request via Fetch API](#post-request-via-fetch-api)
 
 # Introduction
 
@@ -566,3 +567,23 @@ The `<head>` now contains: `<script src="https://kaul.inf.h-brs.de/ccm/dummy/js.
 Result in the Developer Console: `Hello, World!`
 
 Result of the resolved Promise: `{ "foo": "bar" }`
+
+## POST Request via [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)
+
+```js
+const result = await ccm.load( {
+  url: './api/projects',
+  method: 'fetch',
+  init: {
+    method: 'post',
+    headers: {
+      'Accept': 'application/json',
+      'Content-Type': 'application/json'
+    },
+    body: JSON.stringify( {
+      title: 'Example Project',
+      url: 'http://www.example.com'
+    } )
+  }
+} );
+```
