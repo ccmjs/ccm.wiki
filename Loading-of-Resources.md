@@ -21,7 +21,7 @@
 * [More Examples](#more-examples)
   * [Loading the Content of an HTML File with a Relative Path](#loading-the-content-of-an-html-file-with-a-relative-path)
   * [Loading the Content of an JSON File with an Absolute Path](#loading-the-content-of-an-json-file-with-an-absolute-path)
-  * [Loading of a CSS File in the <head> Context](#loading-of-a-css-file-in-the-head-context)
+  * [Loading of a CSS File in the \<head\> Context](#loading-of-a-css-file-in-the-head-context)
 
 # Introduction
 
