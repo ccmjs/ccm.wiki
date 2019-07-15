@@ -513,7 +513,7 @@ The `<head>` now contains:
 ## Cross-domain Loading of Static JSON through a JavaScript File
 
 ```js
-const result = await ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/script.js' );
+const json = await ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/script.js' );
 ```
 
 ```js
