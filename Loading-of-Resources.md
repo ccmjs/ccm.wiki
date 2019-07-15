@@ -398,7 +398,7 @@ This is required so that the HTML element used to load the resource is evaluated
 ## Loading the Content of an HTML File with a Relative Path
 
 ```js
-ccm.load( 'unit_tests/hello.html', console.log );
+const result = await ccm.load( 'unit_tests/hello.html' );
 ```
 
 ```html
@@ -406,7 +406,7 @@ ccm.load( 'unit_tests/hello.html', console.log );
 Hello, <b>World</b>!
 ```
 
-Result in the browser console: `"Hello, <b>World</b>!"`  
+Result: `document-fragment "Hello, <b>World</b>!"`
 
 ## Loading the Content of an JSON File with an Absolute Path
 
