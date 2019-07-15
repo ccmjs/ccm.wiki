@@ -562,5 +562,8 @@ ccm.files[ 'js.php' ] = { foo: '<? echo 'bar'; ?>' };
 console.log( 'Hello, <? echo 'World'; ?>!' );
 ```
 
-The `<head>` now contains: `<script src="https://kaul.inf.h-brs.de/ccm/dummy/js.php">`.  
-The result in the Developer Console is `Hello, World!` and the result of the resolved Promise is: `{ "foo": "bar" }`.
+The `<head>` now contains: `<script src="https://kaul.inf.h-brs.de/ccm/dummy/js.php">`.
+
+Result in the Developer Console: `Hello, World!`
+
+Result of the resolved Promise: `{ "foo": "bar" }`
