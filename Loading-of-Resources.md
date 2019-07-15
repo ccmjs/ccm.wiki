@@ -25,7 +25,7 @@
   * [Loading of a CSS File in a Shadow DOM Context](#loading-of-a-css-file-in-a-shadow-dom-context)
   * [Loading of a CSS File in the Shadow DOM of a *ccm* Instance](#loading-of-a-css-file-in-the-shadow-dom-of-a-ccm-instance)
   * [Preloading of an Image](#preloading-of-an-image)
-  * [Loading of a JavaScript File](#loading-of-a-javascript-file)
+  * [Loading of a JavaScript Library](#loading-of-a-javascript-library)
   * [Loading of a JavaScript File with Subresource Integrity](#loading-of-a-javascript-file-with-subresource-integrity)
   * [Cross-domain Loading of Static JSON through a JavaScript File](#cross-domain-loading-of-static-json-through-a-javascript-file)
   * [Dynamic Loading of an Image](#dynamic-loading-of-an-image)
@@ -480,7 +480,7 @@ await ccm.load( 'https://ccmjs.github.io/ccm/unit_tests/dummy/image.png' );
 
 When the resulting `Promise` is resolved, the loaded image is in the browser cache.
 
-## Loading of a JavaScript File
+## Loading of a JavaScript Library
 
 This example loads the JavaScript library jQuery v3.2.1.
 
