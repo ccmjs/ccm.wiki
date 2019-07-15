@@ -25,6 +25,7 @@
   * [Loading of a CSS File in a Shadow DOM Context](#loading-of-a-css-file-in-a-shadow-dom-context)
   * [Loading of a CSS File in the Shadow DOM of a *ccm* Instance](#loading-of-a-css-file-in-the-shadow-dom-of-a-ccm-instance)
   * [Preloading of an Image](#preloading-of-an-image)
+  * [Loading of a JavaScript File](#loading-of-a-javascript-file)
 
 # Introduction
 
@@ -480,7 +481,7 @@ When the resulting `Promise` is resolved, the loaded image is in the browser cac
 This example loads the JavaScript library jQuery v3.2.1.
 
 ```js
-await ccm.load( 'https://code.jquery.com/jquery-3.2.1.js', console.log );
+await ccm.load( 'https://code.jquery.com/jquery-3.2.1.js' );
 ```
 
 The code contained in the loaded JavaScript file is now executed and the `<head>` contains:  
