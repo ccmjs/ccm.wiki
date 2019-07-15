@@ -455,17 +455,15 @@ This time the CSS rules contained in the CSS file are now active inside the [Sha
 ## Loading of a CSS File in the [Shadow DOM](https://en.wikipedia.org/wiki/Web_Components#Shadow_DOM) of a *ccm* Instance
 
 ```js
-ccm.instance( 'https://akless.github.io/ccm-components/blank/ccm.blank.js', instance => {
+const instance = await ccm.instance( 'https://ccmjs.github.io/akless-components/blank/ccm.blank.js' );
 
-  ccm.load( {
-    url: 'https://akless.github.io/ccm/unit_tests/dummy/style.css',
-    context: instance
-  } );
-
+ccm.load( {
+  url: 'https://akless.github.io/ccm/unit_tests/dummy/style.css',
+  context: instance
 } );
 ```
 
-The CSS rules contained in the CSS file are now active inside the [Shadow DOM](https://en.wikipedia.org/wiki/Web_Components#Shadow_DOM) of the [*ccm* Instance]() and the `<link>` element is appended to its *shadow-root*.
+The CSS rules contained in the CSS file are now active inside the [Shadow DOM](https://en.wikipedia.org/wiki/Web_Components#Shadow_DOM) of the *ccm* Instance and the `<link>` element is appended to its *shadow-root*.
 
 ## Preloading of an Image
 
