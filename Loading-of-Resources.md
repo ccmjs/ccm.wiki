@@ -419,7 +419,7 @@ Result: `document-fragment "Hello, <b>World</b>!"`
 ## Loading the Content of an JSON File with an Absolute Path
 
 ```js
-const data = await ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/data.json' );
+const data = await ccm.load( 'https://ccmjs.github.io/ccm/unit_tests/dummy/data.json' );
 ```
 
 ```json
@@ -434,13 +434,13 @@ If you want to load the static data from a JSON file cross-domain, the data shou
 ## Loading of a CSS File in the `<head>` Context
 
 ```js
-await ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/style.css' );
+await ccm.load( 'https://ccmjs.github.io/ccm/unit_tests/dummy/style.css' );
 ```
 
 The CSS rules contained in the CSS file are now active inside the global DOM.
 
 The `<head>` now contains:  
-`<link rel="stylesheet" type="text/css" href="https://akless.github.io/ccm/unit_tests/dummy/style.css">`
+`<link rel="stylesheet" type="text/css" href="https://ccmjs.github.io/ccm/unit_tests/dummy/style.css">`
 
 ## Loading of a CSS File in a [Shadow DOM](https://en.wikipedia.org/wiki/Web_Components#Shadow_DOM) Context
 
@@ -449,7 +449,7 @@ const shadow = document.createElement( 'div' );
 shadow.attachShadow( { mode: 'open' } );
 
 ccm.load( {
-  url: 'https://akless.github.io/ccm/unit_tests/dummy/style.css',
+  url: 'https://ccmjs.github.io/ccm/unit_tests/dummy/style.css',
   context: shadow
 } );
 ```
@@ -463,7 +463,7 @@ const instance =
   await ccm.instance( 'https://ccmjs.github.io/akless-components/blank/ccm.blank.js' );
 
 ccm.load( {
-  url: 'https://akless.github.io/ccm/unit_tests/dummy/style.css',
+  url: 'https://ccmjs.github.io/ccm/unit_tests/dummy/style.css',
   context: instance
 } );
 ```
@@ -473,7 +473,7 @@ The CSS rules contained in the CSS file are now active inside the [Shadow DOM](h
 ## Preloading of an Image
 
 ```js
-await ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/image.png' );
+await ccm.load( 'https://ccmjs.github.io/ccm/unit_tests/dummy/image.png' );
 ```
 
 When the resulting `Promise` is resolved, the loaded image is in the browser cache.
@@ -495,7 +495,7 @@ This is also an example of setting HTML attributes for the HTML tag that loads a
 
 ```js
 ccm.load( {
-  url: 'https://akless.github.io/ccm/unit_tests/dummy/script.js',
+  url: 'https://ccmjs.github.io/ccm/unit_tests/dummy/script.js',
   attr: {
     integrity: 'sha384-QoLtnRwWkKw2xXw4o/pmW2Z1Zwst5f16sRMbRfP/Ova1nnEN6t2xUwiLOZ7pbbDW',
     crossorigin: 'anonymous'
@@ -505,7 +505,7 @@ ccm.load( {
 
 The `<head>` now contains:
 ```html
-<script src="https://akless.github.io/ccm/unit_tests/dummy/script.js"  
+<script src="https://ccmjs.github.io/ccm/unit_tests/dummy/script.js"  
     integrity="sha384-QoLtnRwWkKw2xXw4o/pmW2Z1Zwst5f16sRMbRfP/Ova1nnEN6t2xUwiLOZ7pbbDW"
     crossorigin="anonymous"></script>
 ```
@@ -513,7 +513,7 @@ The `<head>` now contains:
 ## Cross-domain Loading of Static JSON through a JavaScript File
 
 ```js
-const json = await ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/script.js' );
+const json = await ccm.load( 'https://ccmjs.github.io/ccm/unit_tests/dummy/script.js' );
 ```
 
 ```js
@@ -522,22 +522,6 @@ ccm.files[ 'script.js' ] = { foo: 'bar' };
 ```
 
 Result: `{ "foo": "bar" }`
-
-## Loading of Data from a Server Interface with [JSONP](https://en.wikipedia.org/wiki/JSONP)
-
-This example performs a *ccm* demo login where you can authenticate yourself with any username and password.
-
-```js
-ccm.load( {
-  url: 'https://ccm.inf.h-brs.de',
-  method: 'JSONP',
-  params: {
-    realm: 'ccm'
-  }
-}, console.log );
-```
-
-The result in the browser console is `{ "id": "username", token: "password" }`, where *username* is the selected username and *password* is a server-side generated security token.
 
 ## Dynamic Loading of an Image
 
@@ -564,10 +548,10 @@ If the PHP interface would additionally implement user authentication, images co
 This example loads JavaScript that comes from a PHP interface.
 
 ```js
-ccm.load( {
+const result = await ccm.load( {
   url: 'https://kaul.inf.h-brs.de/ccm/dummy/js.php',
   type: 'js'
-}. console.log );
+} );
 ```
 
 ```php
