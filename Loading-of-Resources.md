@@ -412,7 +412,7 @@ Result: `document-fragment "Hello, <b>World</b>!"`
 ## Loading the Content of an JSON File with an Absolute Path
 
 ```js
-const result = await ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/data.json' );
+ccm.load( 'https://akless.github.io/ccm/unit_tests/dummy/data.json' ).then( result => {} );
 ```
 
 ```json
