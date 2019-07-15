@@ -481,7 +481,7 @@ When the resulting `Promise` is resolved, the loaded image is in the browser cac
 This example loads the JavaScript library jQuery v3.2.1.
 
 ```js
-await ccm.load( 'https://code.jquery.com/jquery-3.2.1.js' );
+ccm.load( 'https://code.jquery.com/jquery-3.2.1.js' );
 ```
 
 The code contained in the loaded JavaScript file is now executed and the `<head>` contains:  
