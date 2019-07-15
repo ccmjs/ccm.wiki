@@ -29,6 +29,7 @@
   * [Loading of a JavaScript File with Subresource Integrity](#loading-of-a-javascript-file-with-subresource-integrity)
   * [Cross-domain Loading of Static JSON through a JavaScript File](#cross-domain-loading-of-static-json-through-a-javascript-file)
   * [Dynamic Loading of an Image](#dynamic-loading-of-an-image)
+  * [Dynamic Loading of JavaScript](#dynamic-loading-of-javascript)
 
 # Introduction
 
