@@ -245,7 +245,7 @@ ccm.files[ 'script.js' ] = { foo: 'bar' };
 ```
 
 ```js
-ccm.load( 'script.js', console.log );
+const result = await ccm.load( 'script.js' );
 ```
 
 Loading this JavaScript file with `ccm.load` results in: `{ foo: 'bar' }`.
