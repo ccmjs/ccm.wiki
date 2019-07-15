@@ -603,3 +603,5 @@ const result = await ccm.load( 'unit_tests/dummy/note.xml' );
 ```
 
 Result: `#document` "\<note\>\<foo\>bar\</foo\>\</note\>"
+
+If you want to load the static data from a XML file cross-domain, the data should instead be provided via a JavaScript file (see [here](#loading-of-javascript) and [here](#cross-domain-loading-of-static-json-through-a-javascript-file)). Then the static data is loaded with [JSONP](https://en.wikipedia.org/wiki/JSONP) and the HTTP request is not blocked by the [Same-origin Policy (SOP)](https://en.wikipedia.org/wiki/Same-origin_policy) of the browser. [JSONP](https://en.wikipedia.org/wiki/JSONP) is not required if [Cross-origin Resource Sharing (CORS)](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing) is already working.
