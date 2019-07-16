@@ -119,9 +119,22 @@ ccm.load( 'hello.html' ).then( result => {} );
 **async await**
 ```js
 const result = await ccm.load( 'hello.html' );
+document.body.appendChild( ccm.helper.html( result ) );
 ```
 
-The variable `result` then contains a `DocumentFragment` that contains the loaded HTML.
+The variable `result` then contains the HTML as *ccm* HTML Data:
+```json
+{
+  "inner": [
+    "Hello, ",
+    {
+      "inner": "World",
+      "tag": "b"
+    },
+    "!"
+  ]
+}
+```
 
 ## Error Handling
 
