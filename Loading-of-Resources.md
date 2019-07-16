@@ -119,7 +119,6 @@ ccm.load( 'hello.html' ).then( result => {} );
 **async await**
 ```js
 const result = await ccm.load( 'hello.html' );
-document.body.appendChild( ccm.helper.html( result ) );
 ```
 
 The variable `result` then contains the HTML as *ccm* HTML Data:
@@ -135,6 +134,8 @@ The variable `result` then contains the HTML as *ccm* HTML Data:
   ]
 }
 ```
+
+With `ccm.helper.html( result )` the HTML can be converted to a DOM Element.
 
 ## Error Handling
 
