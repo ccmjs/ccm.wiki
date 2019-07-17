@@ -220,7 +220,7 @@ The array contains the results in the order in which the parameters were passed.
 
 In this example the variable `results` contains:
 
-`[ {"inner":["Hello, ",{"inner":"World","tag":"b"},"!"] }, "style.css", "image.png" ]`.
+`[ {"inner":["Hello, ",{"inner":"World","tag":"b"},"!"]}, "style.css", "image.png" ]`.
 
 If loading a resource does not supply anything specific, the default result is the URL of the resource. This applies, for example, when loading CSS and images.
 
