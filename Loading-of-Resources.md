@@ -135,7 +135,7 @@ The variable `result` then contains the HTML as *ccm* HTML Data:
 }
 ```
 
-With `ccm.helper.html( result )` the HTML can be converted to a DOM Element.
+With `ccm.helper.html( result )` the HTML can be converted to DOM Elements.
 
 ## Error Handling
 
