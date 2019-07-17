@@ -218,7 +218,7 @@ const results = await ccm.load( 'hello.html', 'style.css', 'image.png' );
 When multiple resources are loaded, the `Promise` provides an array instead of a single value as the result.
 The array contains the results in the order in which the parameters were passed.
 
-In this case, the result in the Developer Console is:  
+This example results in:
 `[ {"inner":["Hello, ",{"inner":"World","tag":"b"},"!"] }, "style.css", "image.png" ]`.
 
 If loading a resource does not supply anything specific, the default result is the URL of the resource. This applies, for example, when loading CSS and images.
