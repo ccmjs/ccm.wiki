@@ -434,7 +434,8 @@ const result = await ccm.load( 'unit_tests/dummy/hello.html' );
 Hello, <b>World</b>!
 ```
 
-Result: `document-fragment "Hello, <b>World</b>!"`
+Result:
+`{"inner":["Hello, ",{"inner":"World","tag":"b"},"!"]}`.
 
 ## Loading the Content of an JSON File with an Absolute Path
 
