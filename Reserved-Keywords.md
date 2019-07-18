@@ -29,3 +29,7 @@ These reserved keywords can be used but have *ccm*-specific semantics:
 * `parent`
 * `root`
 * `user`
+
+## HTML Element
+
+For attribute names of a *ccm*-based HTML element, the same reserved keywords apply as for a property name of a configuration, since the HTML attributes are just another way of specifying properties of a configuration.
