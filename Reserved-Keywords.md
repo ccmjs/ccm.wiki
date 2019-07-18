@@ -25,7 +25,6 @@ These reserved keywords can be used but have *ccm*-specific semantics:
 * `ccm`
 * `element`
 * `ignore`
-* `lang`
 * `onfinish`
 * `parent`
 * `root`
