@@ -21,6 +21,7 @@
 * [More Examples](#more-examples)
   * [Loading the Content of an HTML File with a Relative Path](#loading-the-content-of-an-html-file-with-a-relative-path)
   * [Loading the Content of an JSON File with an Absolute Path](#loading-the-content-of-an-json-file-with-an-absolute-path)
+  * [Loading of HTML as HTML String](#loading-of-html-as-html-string)
   * [Loading of a CSS File in the \<head\> Context](#loading-of-a-css-file-in-the-head-context)
   * [Loading of a CSS File in a Shadow DOM Context](#loading-of-a-css-file-in-a-shadow-dom-context)
   * [Loading of a CSS File in the Shadow DOM of a *ccm* Instance](#loading-of-a-css-file-in-the-shadow-dom-of-a-ccm-instance)
@@ -451,6 +452,17 @@ const data = await ccm.load( 'https://ccmjs.github.io/ccm/unit_tests/dummy/data.
 Result: `{ "foo": "bar" }`
 
 If you want to load the static data from a JSON file cross-domain, the data should instead be provided via a JavaScript file (see [here](#loading-of-javascript) and [here](#cross-domain-loading-of-static-json-through-a-javascript-file)). Then the static data is loaded with [JSONP](https://en.wikipedia.org/wiki/JSONP) and the HTTP request is not blocked by the [Same-origin Policy (SOP)](https://en.wikipedia.org/wiki/Same-origin_policy) of the browser. [JSONP](https://en.wikipedia.org/wiki/JSONP) is not required if [Cross-origin Resource Sharing (CORS)](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing) is already working.
+
+## Loading of HTML as HTML String
+
+const html_string = await ccm.load( {
+  "url": "https://ccmjs.github.io/ccm/unit_tests/dummy/hello.html",
+  "type": "data"
+} );
+
+Result: `Hello, <b>World</b>!`
+
+With `ccm.helper.html2json( html_string )` you can transform the HTML string to *ccm* HTML data.
 
 ## Loading of a CSS File in the `<head>` Context
 
