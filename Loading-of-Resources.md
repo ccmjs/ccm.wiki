@@ -455,10 +455,12 @@ If you want to load the static data from a JSON file cross-domain, the data shou
 
 ## Loading of HTML as HTML String
 
+```js
 const html_string = await ccm.load( {
   "url": "https://ccmjs.github.io/ccm/unit_tests/dummy/hello.html",
   "type": "data"
 } );
+```
 
 Result: `Hello, <b>World</b>!`
 
