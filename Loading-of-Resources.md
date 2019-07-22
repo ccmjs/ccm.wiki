@@ -1,4 +1,4 @@
-> content is up-to-date for *ccm* v22.1.1
+> content is up-to-date for *ccm* v22.2.0
 
 # Table Of Contents
 
