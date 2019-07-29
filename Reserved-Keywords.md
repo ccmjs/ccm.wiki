@@ -18,6 +18,7 @@ These reserved keywords should not be used as property name in a configuration f
 * `id`
 * `index`
 * `init`
+* `meta`
 * `ready`
 * `start`
 * `update`
