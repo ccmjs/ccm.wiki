@@ -7,7 +7,7 @@
 Property names of a *ccm*-based record do not have reserved keywords that can not be used.
 However, the property `key` of a dataset has special *ccm*-specific semantics.
 
-Once the data set is used as a configuration for a ccm-based component instance, the reserved keywords described in the next section must be noticed.
+Once the data set is used as a configuration for a *ccm*-based component instance, the reserved keywords described in the next section must be noticed.
 
 ## Instance Configuration
 
