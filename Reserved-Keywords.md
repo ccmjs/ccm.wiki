@@ -1,4 +1,4 @@
-> content is up-to-date for *ccm* v22.4.0
+> content is up-to-date for *ccm* v22.5.0
 
 # Reserved Keywords
 
