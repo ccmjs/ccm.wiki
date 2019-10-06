@@ -8,9 +8,9 @@ Damit CSS innerhalb des Webseitenbereichs einer _ccm_-basierten Webkomponente ge
     - element
 ```
 
-`root` ist das Kind-Element des zugewiesenen Webseitenbereichs.
+`root` ist das Kind-Element des zugewiesenen Webseitenbereichs (`instance.root`).
 `shadow` ist der darin angelegte Shadow DOM.
-`element` ist der Webseitenbereich, dessen Inhalt dann von der Komponente gestaltet wird.
+`element` ist der Webseitenbereich, dessen Inhalt dann von der Komponente gestaltet wird (`instance.element`).
 
 Seit _ccm_ v23.0.0 kann über die Instanzkonfiguration über die Eigenschaft `shadow` der Shadow DOM-Modus angegeben werden.
 
