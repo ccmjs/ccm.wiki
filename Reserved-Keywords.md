@@ -31,7 +31,7 @@ These reserved keywords can be used but have *ccm*-specific semantics:
 * `onfinish`
 * `parent`
 * `root`
-* `shadow_mode`
+* `shadow`
 * `user`
 
 ## HTML Element
