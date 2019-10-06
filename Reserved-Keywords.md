@@ -1,4 +1,4 @@
-> content is up-to-date for *ccm* v22.5.0
+> content is up-to-date for *ccm* v23.0.0
 
 # Reserved Keywords
 
@@ -31,6 +31,7 @@ These reserved keywords can be used but have *ccm*-specific semantics:
 * `onfinish`
 * `parent`
 * `root`
+* `shadow_mode`
 * `user`
 
 ## HTML Element
