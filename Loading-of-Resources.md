@@ -641,10 +641,7 @@ If you want to load the static data from a XML file cross-domain, the data shoul
 ## Loading of a Module
 
 ```js
-const result = await ccm.load( {
-  url: 'https://ccmjs.github.io/akless-components/modules/helper.js',
-  type: 'module'
-} );
+const result = await ccm.load( 'https://ccmjs.github.io/akless-components/modules/helper.mjs' );
 ```
 
 When loading a Module, the result is an object that contains all things that are exported in the Module.
@@ -654,8 +651,7 @@ In this example `result` contains helper functions.
 
 ```js
 const result = await ccm.load( {
-  url: 'https://ccmjs.github.io/akless-components/modules/helper.js',
-  type: 'module',
+  url: 'https://ccmjs.github.io/akless-components/modules/helper.mjs',
   import: 'loadScript'
 } );
 ```
