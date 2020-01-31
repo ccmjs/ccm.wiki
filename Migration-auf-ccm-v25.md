@@ -11,7 +11,7 @@ Hier die Änderungen von _ccm_ v25.0.0:
 > * bug fix for ignore of comments in HTML templates
 > * ccm.helper.html can process SVG tags inside of ccm HTML data
 
-Die wesentliche nicht-abwärtskompatible Änderung ist, dass viele nicht framework-relevante Hilfsfunktionen in das ES6-Module [helper.mjs](https://ccmjs.github.io/akless-components/modules/helper.mjs) ausgelagert wurden.
+Die wesentliche nicht-abwärtskompatible Änderung ist, dass viele nicht framework-relevante Hilfsfunktionen in das ES6-Module [helper.mjs](https://ccmjs.github.io/akless-components/modules/helper.mjs) ausgelagert wurden. Der Link führt zur latest-Version des helper-Moduls.
 
 Bei der Umstellung einer Komponente auf _ccm_ v25 wird es also zu einem Fehler kommen, wenn auf eine Hilfsfunktion zugegriffen wird, die nun nicht mehr im _ccm_-Framework vorhanden ist.
 
@@ -19,7 +19,7 @@ Hier nun wie das behoben werden kann:
 
 In der Standardkonfiguration im Komponentencode gilt es zunächst das ES6-Modul mit den Hilfsfunktionen einzubinden:
 
-`"helper": [ "ccm.load", "https://ccmjs.github.io/akless-components/modules/versions/helper-2.0.0.mjs" ]`
+`"helper": [ "ccm.load", "https://ccmjs.github.io/akless-components/modules/versions/helper-2.0.0.mjs" ]` (ggf. prüfen ob es inzwischen schon eine aktuellere Version des helper-Moduls gibt)
 
 Dann für die Instanz eine lokale Hilfsvariable `let $` definieren und in der `init`-Methode nun die folgende Zuweisung:
 
@@ -28,3 +28,5 @@ Dann für die Instanz eine lokale Hilfsvariable `let $` definieren und in der `i
 Über `$` kann dann normal auf alle Hilfsfunktionen zugegriffen werden, denn sie enthält nun sowohl die framework-relevanten  als auch die ausgelagerten nicht framework-relevanten Hilfsfunktionen. Sollte es dennoch zu einem Fehler kommen, dass eine Hilfsfunktion nicht korrekt ausführbar ist, dann am besten einmal überprüfen, ob sich für die betroffene Hilfsfunktion aus dem ES6-Modul der Name oder die Parameter geändert haben.
 
 Alle ausgelagerten Hilfsfunktionen sind gut dokumentiert, die API findet sich [hier](https://ccmjs.github.io/akless-components/api/ModuleHelper.html).
+
+Beispiele für Komponenten die mit 
