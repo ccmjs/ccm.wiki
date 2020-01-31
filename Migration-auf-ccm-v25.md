@@ -29,4 +29,6 @@ Dann für die Instanz eine lokale Hilfsvariable `let $` definieren und in der `i
 
 Alle ausgelagerten Hilfsfunktionen sind gut dokumentiert, die API findet sich [hier](https://ccmjs.github.io/akless-components/api/ModuleHelper.html).
 
-Beispiele für Komponenten die mit 
+Beispiele für Komponenten die bereits mit _ccm_ v25 laufen sind
+* [ccm.menu-2.10.1.js](https://ccmjs.github.io/akless-components/menu/versions/ccm.menu-2.10.1.js)
+* [ccm.testsuite-3.0.0.js](https://ccmjs.github.io/akless-components/testsuite/versions/ccm.testsuite-3.0.0.js)
