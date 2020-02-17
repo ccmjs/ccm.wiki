@@ -19,7 +19,7 @@ var component = {
          */
         const self = this;
 
-        this.start = callback => {
+        this.start = async () => {
 
             /*
              * Gets all data
@@ -32,9 +32,7 @@ var component = {
              */
             self.store.get('key', function (value) {
                 console.log(value);
-            });
-
-            callback && callback();
+            });    
         };
     }
 };
@@ -73,7 +71,7 @@ On the second level the data will be managed in a client-side database. Than all
 var component = {
 
     config: {
-        "store": ["ccm.store", {store: 'data-level-2'}]
+        "store": ["ccm.store", { name: 'data-level-2' }]
     },
 
     Instance: function () {
@@ -84,7 +82,7 @@ var component = {
          */
         const self = this;
 
-        this.start = callback => {
+        this.start = async () => {
 
             /*
              * Set multiple data
@@ -148,21 +146,19 @@ var component = {
              * Deletes dataset with key "2"
              */
             self.store.del(2);
-
-            callback && callback();
         };
     }
 };
 ```
 
 ### Data Level 3: Server-side Database
-On the third level the data will be managed in any server-side database of choice. The server must have an _ccm_ compatible interface. Than all managed datasets are stored persistently on a server and they are not bound to a specific client. Different network protocols are possible for communication between client and server. In case of realtime communication with Web Socket as network protocol for a _ccm_ datastore with data level 3, the server informs every active client about changing data sets. Then a _ccm_ component which uses such a datastore can react to this changes. That means mostly to update immediately content in the frontend.
+On the third level the data will be managed in any server-side database of choice. The server must have an _ccm_ compatible interface. Than all managed datasets are stored persistently on a server and they are not bound to a specific client. Different network protocols are possible for communication between client and server. In case of realtime communication with Web Socket as network protocol for a _ccm_ datastore with data level 3, the server informs every active client about changing data sets. Then a _ccm_ component which uses such a datastore can react to these changes. That means mostly to update immediately content in the frontend.
 
 ```javascript
 var component = {
 
     config: {
-        "store": ["ccm.store", {store: 'data-level-3', url: 'http://path/to/server/interface'}]
+        "store": [ "ccm.store", { name: 'data-level-3', url: 'http://path/to/server/interface' }]
     },
 
     Instance: function () {
@@ -173,7 +169,7 @@ var component = {
          */
         const self = this;
 
-        this.start = callback => {
+        this.start = async () => {
 
             /*
              * Set multiple data
@@ -238,7 +234,6 @@ var component = {
              */
             self.store.del(2);
 
-            callback && callback();
         };
     }
 };
