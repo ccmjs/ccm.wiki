@@ -1,0 +1,1 @@
+All dependendencies that are under the `ignore` property in a instance configuration are not solved automatically from _ccm_.
