@@ -1,0 +1,2 @@
+At the moment we have an API for the outsources ccm helper functions which are found in https://ccmjs.github.io/akless-components/modules/helper.mjs:
+* https://ccmjs.github.io/akless-components/api/ModuleHelper.html
