@@ -12,6 +12,8 @@ First, a dependency on the user component is added in the instance configuration
 ]
 ```
 
+In the start method you can then use something of this:
+
 ```js
 // log in user if not already logged in
 await this.user.login();
