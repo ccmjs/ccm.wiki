@@ -636,6 +636,25 @@ const result = await ccm.load( 'https://ccmjs.github.io/akless-components/module
 When loading a Module, the result is an object that contains all things that are exported in the Module.
 In this example `result` contains helper functions.
 
+## Loading of a single Function
+
+```js
+const sleep = await ccm.load( { url: 'https://ccmjs.github.io/akless-components/modules/helper.mjs', import: 'sleep' } );
+```
+
+```js
+/* helper.mjs.js */
+...
+export function sleep( time ) { return new Promise( resolve => setTimeout( resolve, time ) ); }
+...
+```
+
+The result is the helper function `sleep`. It now can be called like that:
+
+```js
+await sleep( 10000 );  // wait 10 seconds
+```
+
 ## Loading of a Function via a Module
 
 ```js
