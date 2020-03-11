@@ -166,18 +166,6 @@ data     | Object of the XMLHttpRequest
 error    | Error Object of the failed XMLHttpRequest
 resource | Passed Resource Data Object
 
-For example, `call` could be used to re-execute the same method call after a certain wait time:
-
-```js
-try {
-  await ccm.load( 'not_available.html' );
-}
-catch ( error ) {
-  await ccm.helper.sleep( 10000 );        // wait 10s
-  await ccm.helper.action( error.call );  // try again
-}
-```
-
 In case of a XMLHttpRequest the HTTP status code and the response text can be checked via `data` and with `error` you can get the responded error message:
 
 ```js
