@@ -334,7 +334,7 @@ const result = await ccm.load( {
 ```php
 /* echo.php */
 <?php
-echo 'Hello, '.filter_input( INPUT_GET, 'name', FILTER_SANITIZE_STRING );
+echo 'Hello, '.filter_input( INPUT_POST, 'name', FILTER_SANITIZE_STRING );
 ?>
 ```
 
