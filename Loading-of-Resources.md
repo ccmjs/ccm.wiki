@@ -104,7 +104,7 @@ params   | HTTP parameters to send (in the case of a data exchange).
 headers  | HTTP headers to be set in the case of a HTTP request.
 attr     | HTML attributes to be set for the HTML tag that loads the resource.
 init     | `init` object. Only relevant when using the [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch) (`method: 'fetch'`).
-import   | Name of the extern function to be imported. Only relevant for loading of a ES6 module. If not specified, all functions of the module are loaded.
+import   | Name of the extern function to be imported. Only relevant for loading of a ES6 module. If not specified, all functions of the module are imported.
 type     | Resource is loaded as `'css'`, `'data'`, `'html'`, `'image'`, `'js'`, `'module'` or `'xml'`. If not specified, the type is automatically recognized by the file extension. If the file extension is unknown, `'data'` is used by default.
 
 ## Result of a `ccm.load` Call
