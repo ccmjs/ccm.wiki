@@ -34,6 +34,7 @@
   * [POST Request via Fetch API](#post-request-via-fetch-api)
   * [Loading of a static XML file](#loading-of-a-static-xml-file)
   * [Loading of a Module](#loading-of-a-module)
+  * [Loading of a single Function](#loading-of-a-single-function)
   * [Loading of a Function via a Module](#loading-of-a-function-via-a-module)
 
 # Introduction
@@ -639,17 +640,22 @@ In this example `result` contains helper functions.
 ## Loading of a single Function
 
 ```js
-const sleep = await ccm.load( { url: 'https://ccmjs.github.io/akless-components/modules/helper.mjs', import: 'sleep' } );
+const sleep = await ccm.load( {
+  url: 'https://ccmjs.github.io/akless-components/modules/helper.mjs',
+  import: 'sleep'
+} );
 ```
 
 ```js
 /* helper.mjs.js */
 ...
-export function sleep( time ) { return new Promise( resolve => setTimeout( resolve, time ) ); }
+export function sleep( time ) {
+  return new Promise( resolve => setTimeout( resolve, time ) );
+}
 ...
 ```
 
-The result is the helper function `sleep`. It now can be called like that:
+The result is the helper function `sleep`. It can now be called like that:
 
 ```js
 await sleep( 10000 );  // wait 10 seconds
