@@ -34,7 +34,6 @@
   * [POST Request via Fetch API](#post-request-via-fetch-api)
   * [Loading of a static XML file](#loading-of-a-static-xml-file)
   * [Loading of a Module](#loading-of-a-module)
-  * [Loading of a single Function](#loading-of-a-single-function)
   * [Loading of a Function via a Module](#loading-of-a-function-via-a-module)
 
 # Introduction
@@ -637,7 +636,7 @@ const result = await ccm.load( 'https://ccmjs.github.io/akless-components/module
 When loading a Module, the result is an object that contains all things that are exported in the Module.
 In this example `result` contains helper functions.
 
-## Loading of a single Function
+## Loading of a Function via a Module
 
 ```js
 const sleep = await ccm.load( {
@@ -655,20 +654,10 @@ export function sleep( time ) {
 ...
 ```
 
-The result is the helper function `sleep`. It can now be called like that:
+The result is the helper function `sleep` from the loaded Module. It can now be called like that:
 
 ```js
 await sleep( 10000 );  // wait 10 seconds
 ```
 
-## Loading of a Function via a Module
-
-```js
-const result = await ccm.load( {
-  url: 'https://ccmjs.github.io/akless-components/modules/helper.mjs',
-  import: 'loadScript'
-} );
-```
-
-The result is the helper function `loadScript` from the loaded Module.
 So in *ccm* it's possible to specify single interchangeable external JavaScript functions as dependencies in the configuration to a *ccm*-based component instance.
