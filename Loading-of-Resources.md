@@ -613,7 +613,7 @@ const result = await ccm.load( {
 ## Loading of a static XML file
 
 ```js
-const result = await ccm.load( 'unit_tests/dummy/note.xml' );
+const result = await ccm.load( 'https://ccmjs.github.io/ccm/unit_tests/dummy/note.xml' );
 ```
 
 ```xml
