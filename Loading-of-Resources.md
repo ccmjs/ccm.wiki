@@ -416,7 +416,7 @@ This is required so that the HTML element used to load the resource is evaluated
 ## Loading the Content of an HTML File with a Relative Path
 
 ```js
-const result = await ccm.load( 'unit_tests/dummy/hello.html' );
+const result = await ccm.load( 'https://ccmjs.github.io/ccm/unit_tests/dummy/hello.html' );
 ```
 
 ```html
