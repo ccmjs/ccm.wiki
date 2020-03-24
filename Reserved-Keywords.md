@@ -25,6 +25,7 @@ These reserved keywords should not be used as property name in a configuration f
 
 These reserved keywords can be used but have *ccm*-specific semantics:
 
+* `breakpoints`
 * `ccm`
 * `element`
 * `ignore`
