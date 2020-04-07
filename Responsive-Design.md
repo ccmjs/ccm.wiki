@@ -22,23 +22,36 @@ CSS:
 ## Own breakpoints
 It is possible to set your own breakpoints. It should be noted that the standard breakpoints then no longer exist.
 Own breakpoints can be specified in the config:
-```text
+
+```js
 config: {
      "breakpoints": {BP1: 300, BP2: 600},
-     
      // ...
-     
 }
 ```
 
 ## Deactivate Responsive Design
 To deactivate this function the parameter "breakpoints" in the config has to be set to false:
 
-```text
+```js
 config: {
      "breakpoints": false,
-     
      // ...
-     
+}
+```
+
+## Lister for Breakpoints
+
+A *ccm* instance can have an instance method for listening to the responsive breakpoints:
+
+```js
+this.onbreakpoint = width => console.log( width );
+```
+
+This callback can also be set in the instance configuration with higher priority:
+
+```js
+config: {
+  onbreakpoint: width => console.log( width )
 }
 ```
