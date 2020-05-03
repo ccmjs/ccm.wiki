@@ -1,4 +1,4 @@
-To protect datasets to be read, manipulated or deleted by not authorized persons, each dataset can be appended by persmission settings. There are seperate persmissions for each CRUD-operation (_get_, _set_ and/or _del_). To make authentifikation easy, there can be multiple login-methods configured.
+To protect datasets to be read, manipulated or deleted by not authorized persons, each dataset can be appended by permission settings. There are seperate permissions for each CRUD-operation (_get_, _set_ and/or _del_). To make authentification easy, there can be multiple login-methods configured.
 ## Basic Structure
 By appending the following basic structure to _each_ dataset that should be protected the permissions are set:
 ```
@@ -21,25 +21,27 @@ In some cases multiple groups should be added to a operation for setting permiss
     realm: 'guest',
     group: {
         abc: [ 'john', 'jane' ],
-        xyz: [ 'foo', 'bar' ],
+        xyz: [ 'foo', 'bar' ]
+    },
     access: {
             get: 'abc',
             set: [ 'abc', 'xyz' ],
             del: '%user%' 
         }
-    ]
+    }
 }
 ```
-In this example the group `abc` gets persmission for getting data. The groups `abc` _and_ `xyz` is allowed to set (create or update) datasets. Only the current logged in user is allowed to delete the dataset.
+In this example the group `abc` gets permission for getting data. The groups `abc` _and_ `xyz` is allowed to set (create or update) datasets. Only the current logged in user is allowed to delete the dataset.
 ## Time-Depending Permission
-In some cases permissions are only meaningful depending on the current time. For example persmission should only be granted for a period of time. After this time the permission should be refused. The following code example illustrates the ways time depending persmissions are set.
+In some cases permissions are only meaningful depending on the current time. For example permission should only be granted for a period of time. After this time the permission should be refused. The following code example illustrates the ways time depending permissions are set.
 ```
 “_”: {
     creator: 'john',
     realm: 'guest',
     group: {
         abc: [ 'john', 'jane' ],
-        xyz: [ 'foo', 'bar' ],
+        xyz: [ 'foo', 'bar' ]
+    },
     access: [
         [ '2018-03-12', 'creator' ],
 	[ '2018-03-17', {
