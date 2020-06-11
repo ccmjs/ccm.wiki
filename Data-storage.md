@@ -234,6 +234,16 @@ var component = {
              */
             self.store.del(2);
 
+
+            /*
+             * Create dataset with auto created key
+             */
+            let autoKey = self.store.set({
+                "value": {
+                    "first_name": "Elicia",
+                    "last_name": "Giorgini"
+                }
+            });
         };
     }
 };
