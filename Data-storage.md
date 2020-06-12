@@ -238,7 +238,7 @@ var component = {
             /*
              * Create dataset with auto created key
              */
-            let autoKey = self.store.set({
+            let autoKey = await self.store.set({
                 "value": {
                     "first_name": "Elicia",
                     "last_name": "Giorgini"
