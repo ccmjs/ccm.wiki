@@ -24,10 +24,9 @@ In some cases multiple groups should be added to a operation for setting permiss
         xyz: [ 'foo', 'bar' ]
     },
     access: {
-            get: 'abc',
-            set: [ 'abc', 'xyz' ],
-            del: '%user%' 
-        }
+        get: 'abc',
+        set: [ 'abc', 'xyz' ],
+        del: '%user%'
     }
 }
 ```
