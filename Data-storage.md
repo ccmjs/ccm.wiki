@@ -30,9 +30,7 @@ var component = {
             /*
              * Gets Dataset with key "key"
              */
-            await self.store.get('key', function (value) {
-                console.log(value);
-            });    
+            console.log(await self.store.get('key'));    
         };
     }
 };
@@ -127,9 +125,7 @@ var component = {
             /*
              * Get value of data with key "2"
              */
-            await self.store.get(2, function (value) {
-                console.log(value);
-            });
+            console.log(await self.store.get(2));
 
             /*
              * Update dataset with key "2" and values given
@@ -224,9 +220,7 @@ var component = {
             /*
              * Get value of data with key "2"
              */
-            await self.store.get(2, function (value) {
-                console.log(value);
-            });
+            console.log(await self.store.get(2));
 
             /*
              * Update dataset with key "2" and values given
