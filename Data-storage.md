@@ -13,24 +13,18 @@ var component = {
 
     Instance: function () {
 
-        /**
-         * own reference for inner functions
-         * @type {Instance}
-         */
-        const self = this;
-
         this.start = async () => {
 
             /*
              * Gets all data
              */
-            const data = await self.store.get();
+            const data = await this.store.get();
             console.log(data);
 
             /*
              * Gets Dataset with key "key"
              */
-            console.log(await self.store.get('key'));    
+            console.log(await this.store.get('key'));    
         };
     }
 };
@@ -74,19 +68,13 @@ var component = {
 
     Instance: function () {
 
-        /**
-         * own reference for inner functions
-         * @type {Instance}
-         */
-        const self = this;
-
-        this.start = async () => {
+         this.start = async () => {
 
             /*
              * Set multiple data
              */
 
-            await self.store.set({
+            await this.store.set({
                 "key": 1,
                 "value": {
                     "first_name": "Brok",
@@ -94,7 +82,7 @@ var component = {
                 }
             });
 
-            await self.store.set({
+            await this.store.set({
                 "key": 2,
                 "value": {
                     "first_name": "Raddie",
@@ -102,7 +90,7 @@ var component = {
                 }
             });
 
-            await self.store.set({
+            await this.store.set({
                 "key": 3,
                 "value": {
                     "first_name": "Filide",
@@ -113,24 +101,24 @@ var component = {
             /*
              * Get all data
              */
-            const data = await self.store.get();
+            const data = await this.store.get();
 
             /*
              * Iterate through all data
              */
-            data.forEach(function (element) {
+            data.forEach((element) => {
                 console.log(element);
             });
 
             /*
              * Get value of data with key "2"
              */
-            console.log(await self.store.get(2));
+            console.log(await this.store.get(2));
 
             /*
              * Update dataset with key "2" and values given
              */
-            await self.store.set({
+            await this.store.set({
                 "key": 2,
                 "value": {
                     "first_name": "Elicia",
@@ -141,12 +129,12 @@ var component = {
             /*
              * Deletes dataset with key "2"
              */
-            await self.store.del(2);
+            await this.store.del(2);
 
             /*
              * Create dataset with auto created key
              */
-            let autoKey = await self.store.set({
+            let autoKey = await this.store.set({
                 "value": {
                     "first_name": "Elicia",
                     "last_name": "Giorgini"
@@ -169,19 +157,13 @@ var component = {
 
     Instance: function () {
 
-        /**
-         * own reference for inner functions
-         * @type {Instance}
-         */
-        const self = this;
-
         this.start = async () => {
 
             /*
              * Set multiple data
              */
 
-            await self.store.set({
+            await this.store.set({
                 "key": 1,
                 "value": {
                     "first_name": "Brok",
@@ -189,7 +171,7 @@ var component = {
                 }
             });
 
-            await self.store.set({
+            await this.store.set({
                 "key": 2,
                 "value": {
                     "first_name": "Raddie",
@@ -197,7 +179,7 @@ var component = {
                 }
             });
 
-            await self.store.set({
+            await this.store.set({
                 "key": 3,
                 "value": {
                     "first_name": "Filide",
@@ -208,24 +190,24 @@ var component = {
             /*
              * Get all data
              */
-            const data = await self.store.get();
+            const data = await this.store.get();
 
             /*
              * Iterate through all data
              */
-            data.forEach(function (element) {
+            data.forEach((element) => {
                 console.log(element);
             });
 
             /*
              * Get value of data with key "2"
              */
-            console.log(await self.store.get(2));
+            console.log(await this.store.get(2));
 
             /*
              * Update dataset with key "2" and values given
              */
-            await self.store.set({
+            await this.store.set({
                 "key": 2,
                 "value": {
                     "first_name": "Elicia",
@@ -236,13 +218,13 @@ var component = {
             /*
              * Deletes dataset with key "2"
              */
-            await self.store.del(2);
+            await this.store.del(2);
 
 
             /*
              * Create dataset with auto created key
              */
-            let autoKey = await self.store.set({
+            let autoKey = await this.store.set({
                 "value": {
                     "first_name": "Elicia",
                     "last_name": "Giorgini"
