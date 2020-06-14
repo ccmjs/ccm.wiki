@@ -24,13 +24,13 @@ var component = {
             /*
              * Gets all data
              */
-            const data = self.store.get();
+            const data = await self.store.get();
             console.log(data);
 
             /*
              * Gets Dataset with key "key"
              */
-            self.store.get('key', function (value) {
+            await self.store.get('key', function (value) {
                 console.log(value);
             });    
         };
@@ -88,7 +88,7 @@ var component = {
              * Set multiple data
              */
 
-            self.store.set({
+            await self.store.set({
                 "key": 1,
                 "value": {
                     "first_name": "Brok",
@@ -96,7 +96,7 @@ var component = {
                 }
             });
 
-            self.store.set({
+            await self.store.set({
                 "key": 2,
                 "value": {
                     "first_name": "Raddie",
@@ -104,7 +104,7 @@ var component = {
                 }
             });
 
-            self.store.set({
+            await self.store.set({
                 "key": 3,
                 "value": {
                     "first_name": "Filide",
@@ -115,7 +115,7 @@ var component = {
             /*
              * Get all data
              */
-            const data = self.store.get();
+            const data = await self.store.get();
 
             /*
              * Iterate through all data
@@ -127,14 +127,14 @@ var component = {
             /*
              * Get value of data with key "2"
              */
-            self.store.get(2, function (value) {
+            await self.store.get(2, function (value) {
                 console.log(value);
             });
 
             /*
              * Update dataset with key "2" and values given
              */
-            self.store.set({
+            await self.store.set({
                 "key": 2,
                 "value": {
                     "first_name": "Elicia",
@@ -145,7 +145,17 @@ var component = {
             /*
              * Deletes dataset with key "2"
              */
-            self.store.del(2);
+            await self.store.del(2);
+
+            /*
+             * Create dataset with auto created key
+             */
+            let autoKey = await self.store.set({
+                "value": {
+                    "first_name": "Elicia",
+                    "last_name": "Giorgini"
+                }
+            });
         };
     }
 };
@@ -175,7 +185,7 @@ var component = {
              * Set multiple data
              */
 
-            self.store.set({
+            await self.store.set({
                 "key": 1,
                 "value": {
                     "first_name": "Brok",
@@ -183,7 +193,7 @@ var component = {
                 }
             });
 
-            self.store.set({
+            await self.store.set({
                 "key": 2,
                 "value": {
                     "first_name": "Raddie",
@@ -191,7 +201,7 @@ var component = {
                 }
             });
 
-            self.store.set({
+            await self.store.set({
                 "key": 3,
                 "value": {
                     "first_name": "Filide",
@@ -202,7 +212,7 @@ var component = {
             /*
              * Get all data
              */
-            const data = self.store.get();
+            const data = await self.store.get();
 
             /*
              * Iterate through all data
@@ -214,14 +224,14 @@ var component = {
             /*
              * Get value of data with key "2"
              */
-            self.store.get(2, function (value) {
+            await self.store.get(2, function (value) {
                 console.log(value);
             });
 
             /*
              * Update dataset with key "2" and values given
              */
-            self.store.set({
+            await self.store.set({
                 "key": 2,
                 "value": {
                     "first_name": "Elicia",
@@ -232,7 +242,7 @@ var component = {
             /*
              * Deletes dataset with key "2"
              */
-            self.store.del(2);
+            await self.store.del(2);
 
 
             /*
