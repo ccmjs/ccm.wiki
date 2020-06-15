@@ -21,12 +21,12 @@ In some cases multiple groups should be added to a operation for setting permiss
     realm: 'guest',
     group: {
         abc: [ 'john', 'jane' ],
-        xyz: [ 'foo', 'bar' ]
+        xyz: [ 'foo', 'bar', '%user%' ]
     },
     access: {
         get: 'abc',
         set: [ 'abc', 'xyz' ],
-        del: '%user%'
+        del: 'creator'
     }
 }
 ```
@@ -46,7 +46,7 @@ In some cases permissions are only meaningful depending on the current time. For
 	[ '2018-03-17', {
             get: 'abc',
             set: [ 'abc', 'xyz'],
-            del: '%user%' 
+            del: 'creator' 
         }],
 	[ '2018-03-22', 'all' ]
     ]
