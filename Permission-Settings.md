@@ -31,6 +31,35 @@ In some cases multiple groups should be added to a operation for setting permiss
 }
 ```
 In this example the group `abc` gets permission for getting data. The groups `abc` _and_ `xyz` is allowed to set (create or update) datasets. Only the current logged in user is allowed to delete the dataset.
+## Permission for only one groups
+In some cases only one groups should be added to a operation for setting permissions.
+```
+“_”: {
+    creator: 'john',
+    realm: 'guest',
+    group: [ 'john', 'jane' ],
+    access: {
+        get: 'all',
+        set: 'group',
+        del: 'group'
+    }
+}
+```
+In this example the everybody gets permission for getting data. The define group is allowed to set (create or update) and delete datasets.
+## Permission for a realm
+In some cases all users of a realm should be added to a operation for setting permissions.
+```
+“_”: {
+    creator: 'john',
+    realm: 'cloud',
+    access: {
+        get: 'all',
+        set: 'realm',
+        del: 'realm'
+    }
+}
+```
+In this example the everybody gets permission for getting data. The defined realm is allowed to set (create or update) and delete datasets.
 ## Time-Depending Permission
 In some cases permissions are only meaningful depending on the current time. For example permission should only be granted for a period of time. After this time the permission should be refused. The following code example illustrates the ways time depending permissions are set.
 ```
