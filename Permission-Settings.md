@@ -31,7 +31,7 @@ In some cases multiple groups should be added to a operation for setting permiss
 }
 ```
 In this example the group `abc` gets permission for getting data. The groups `abc` _and_ `xyz` is allowed to set (create or update) datasets. Only the current logged in user is allowed to delete the dataset.
-## Permission for only one groups
+## Permission for only one group
 In some cases only one groups should be added to a operation for setting permissions.
 ```
 “_”: {
