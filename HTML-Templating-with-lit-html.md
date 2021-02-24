@@ -1,3 +1,5 @@
+> content is up-to-date for *ccm* v26.1.1
+
 Since _ccmjs_ v26 you can also specify HTML templates via _lit-html_.
 
 Usually, a `templates.mjs` is stored in the _resources_ folder of a component, via which the HTML templates can then be specified, for example, as follows:
