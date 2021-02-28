@@ -1,3 +1,3 @@
-Die _ccmjs_-Webtechnologie ist ein clientseitiges Komponentenmodell (english: **C**lient-side **C**omponent **M**odel), das im Wesentlichen einen JavaScript-Befehl bereitstellt, über den in einen Webseitenbereich eine App eingebettet werden kann.
+Die _ccmjs_-Webtechnologie ist ein clientseitiges Komponentenmodell (english: **C**lient-side **C**omponent **M**odel), die im Wesentlichen einen JavaScript-Befehl bereitstellt, über den in einen Webseitenbereich eine App eingebettet werden kann.
 
 ...
