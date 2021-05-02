@@ -56,3 +56,5 @@ The templates are then integrated and used in the component as follows:
   ...
 } )();
 ```
+
+The data that are dynamically integrated into an HTML template are passed as parameters to the function that returns the HTML template. For example, the reference to the component instance can also be passed. To ensure that no principles are violated, only read access to the instance is allowed within a template function. The state of the component instance should not be changed. The behavior should also not be specified in a template function. Callbacks for certain events are to be passed as parameters and not to be defined within the template function.
