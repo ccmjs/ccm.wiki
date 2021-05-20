@@ -1,4 +1,4 @@
-Examples:
+Example:
 
 ```js
 {
@@ -19,7 +19,7 @@ Examples:
 }
 ```
 
-Examples for `observes`:
+Examples for `observe`:
 
 ```js
 "dataset_A"
