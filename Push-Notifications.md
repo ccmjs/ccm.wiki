@@ -8,6 +8,7 @@ Example:
       "auth": "...",    // authentication secret
       "p256dh": "..."   // public key
     },
+    "proxy": "...",       // proxy URL (default: no proxy)
     "db": "mongo|redis",  // database name (default: "mongo")
     "stores": [
       {
