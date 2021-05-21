@@ -58,6 +58,8 @@ An array with a mix of given unique keys and simple queries can also be used.
 "store_A"
 ```
 
+Observes all datasets in the datastore `store_A`.
+
 ```js
 {
   "name": "store_A",
@@ -65,9 +67,13 @@ An array with a mix of given unique keys and simple queries can also be used.
 }
 ```
 
+Observes the datasets of the datastore `store_A` that are defined in `observe`.
+
 ```js
 [ "store_A", "store_B", ... ]
 ```
+
+Observes all datasets of the datastores whose name is specified in the array.
 
 ```js
 [
@@ -83,6 +89,8 @@ An array with a mix of given unique keys and simple queries can also be used.
 ]
 ```
 
+The array can also contain objects to observe only specific datasets in different datastores.
+
 ```js
 [
   "store_A",
@@ -93,3 +101,5 @@ An array with a mix of given unique keys and simple queries can also be used.
   ...
 ]
 ```
+
+An array with a mix of given datastore names and objects can also be used.
