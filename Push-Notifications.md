@@ -3,19 +3,21 @@ Example:
 ```js
 {
   "sub": {
-    "endpoint": "...",  // unique endpoint identifier
+    "endpoint": "...",    // unique endpoint identifier
     "keys": {
-      "auth": "...",    // authentication secret
-      "p256dh": "..."   // public key
+      "auth": "...",      // authentication secret
+      "p256dh": "..."     // public key
     },
     "proxy": "...",       // proxy URL (default: no proxy)
     "db": "mongo|redis",  // database name (default: "mongo")
     "stores": [
       {
-        "name": "...",     // datastore name (MongoDB: collection name)
+        "name": "...",    // datastore name (MongoDB: collection name)
         "observe": {...}  // key, keys or query to define observed datasets (MongoDB only, default: all)
       }
-    ]
+    ],
+    "token": "...",       // token of already logged in user (optional)
+    "realm": "..."        // realm of already logged in user (only if a token is passed)
   }
 }
 ```
