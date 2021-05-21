@@ -15,7 +15,7 @@ Example for POST params to subscribe for push notifications:
     "stores": [
       {
         "name": "...",    // datastore name (MongoDB: collection name)
-        "observe": {...}  // key, keys or query (MongoDB only) to define observed datasets (default: all)
+        "observe": {...}  // key, keys or simple query to define observed datasets (default: all)
       }
     ],
     "token": "...",       // token of already logged in user (optional)
