@@ -30,17 +30,25 @@ Examples for `observe`:
 "dataset_A"
 ```
 
+Observes the dataset with the unique key `dataset_A`.
+
 ```js
 [ "dataset_A", "dataset_B", ... ]
 ```
+
+Observes all datasets whose unique key is specified in the array.
 
 ```js
 { "key": "value" }
 ```
 
+Observes all datasets that have the value `value` at property `key`. So this is a simple query.
+
 ```js
 [ "dataset_A", { "key": "value" }, ... ]
 ```
+
+An array with a mix of given unique keys and simple queries can also be used.
 
 Examples for `stores`:
 
