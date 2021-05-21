@@ -1,4 +1,6 @@
-Example:
+The _ccmjs_ cloud service for data management on ccm2.inf.h-brs.de supports push notifications. A client-side service worker can subscribe for push notifications. A push notification is triggered when a dataset in the server-side database has changed. The client-side can specify which datasets in which datastores are observed.
+
+Example for POST params to subscribe for push notifications:
 
 ```js
 {
