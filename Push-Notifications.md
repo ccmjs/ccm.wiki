@@ -7,21 +7,17 @@ The _ccmjs_ cloud service for data management on ccm2.inf.h-brs.de supports push
 ```js
 {
   "sub": {
-    "endpoint": "...",    // unique endpoint identifier
-    "keys": {
-      "auth": "...",      // authentication secret
-      "p256dh": "..."     // public key
-    },
-    "proxy": "...",       // proxy URL (default: no proxy)
-    "db": "mongo|redis",  // database name (default: "mongo")
+    "subscription": {...},  // subscription object from service worker
+    "proxy": "...",         // proxy URL (default: no proxy)
+    "db": "mongo|redis",    // database name (default: "mongo")
     "stores": [
       {
-        "name": "...",    // datastore name (MongoDB: collection name)
-        "observe": {...}  // key, keys or simple query to define observed datasets (default: all)
+        "name": "...",      // datastore name (MongoDB: collection name)
+        "observe": {...}    // key, keys or simple query to define observed datasets (default: all)
       }
     ],
-    "token": "...",       // token of already logged in user (optional)
-    "realm": "..."        // realm of already logged in user (only if a token is passed)
+    "token": "...",         // token of already logged in user (optional)
+    "realm": "..."          // realm of already logged in user (only if a token is passed)
   }
 }
 ```
