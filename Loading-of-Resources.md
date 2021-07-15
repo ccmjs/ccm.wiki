@@ -639,10 +639,7 @@ In this example `result` contains helper functions.
 ## Loading of a Function via a Module
 
 ```js
-const sleep = await ccm.load( {
-  url: 'https://ccmjs.github.io/akless-components/modules/helper.mjs',
-  import: 'sleep'
-} );
+const sleep = await ccm.load( 'https://ccmjs.github.io/akless-components/modules/helper.mjs#sleep' );
 ```
 
 ```js
