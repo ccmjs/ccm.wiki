@@ -1,4 +1,4 @@
-> content is up-to-date for *ccm* v26.4.1
+> content is up-to-date for *ccmjs* v26.4.1
 
 # Table Of Contents
 
@@ -24,7 +24,7 @@
   * [Loading of HTML as HTML String](#loading-of-html-as-html-string)
   * [Loading of a CSS File in the \<head\> Context](#loading-of-a-css-file-in-the-head-context)
   * [Loading of a CSS File in a Shadow DOM Context](#loading-of-a-css-file-in-a-shadow-dom-context)
-  * [Loading of a CSS File in the Shadow DOM of a *ccm* Instance](#loading-of-a-css-file-in-the-shadow-dom-of-a-ccm-instance)
+  * [Loading of a CSS File in the Shadow DOM of a *ccmjs* Instance](#loading-of-a-css-file-in-the-shadow-dom-of-a-ccm-instance)
   * [Preloading of an Image](#preloading-of-an-image)
   * [Loading of a JavaScript Library](#loading-of-a-javascript-library)
   * [Loading of a JavaScript File with Subresource Integrity](#loading-of-a-javascript-file-with-subresource-integrity)
@@ -38,12 +38,12 @@
 
 # Introduction
 
-The [*ccm* Framework]() provides a service for asynchronous loading of resources.
+The [*ccmjs* core script]() provides a service for asynchronous loading of resources.
 It could be used with the method `ccm.load`.
 With `ccm.load` you can load resources like HTML, CSS, Images, JavaScript, Modules, JSON and XML data on-demand and cross-domain.
 On a single `ccm.load` call several resources can be loaded at once.
 It can be flexibly controlled which resources are loaded in serial and which in parallel.
-The results are passed as a `Promise`. So you can also use `ccm.load` with `async await`. Everything that can be loaded via `ccm.load` can also be specified as resource dependency like `[ 'ccm.load', ... ]` in configurations for *ccm*-based component instances and is therefore flexibly exchangeable.
+The results are passed as a `Promise`. So you can also use `ccm.load` with `async await`. Everything that can be loaded via `ccm.load` can also be specified as resource dependency like `[ 'ccm.load', ... ]` in configurations for *ccmjs*-based component instances and is therefore flexibly exchangeable.
 
 # Syntax
 
@@ -123,7 +123,7 @@ ccm.load( 'hello.html' ).then( result => {} );
 const result = await ccm.load( 'hello.html' );
 ```
 
-The variable `result` then contains the HTML as *ccm* HTML Data:
+The variable `result` then contains the HTML as *ccmjs* HTML Data:
 ```json
 {
   "inner": [
@@ -288,7 +288,7 @@ Loading this JavaScript file with `ccm.load` results in: `{ foo: 'bar' }`.
 `ccm.load` returns as a result of loading a JavaScript file what the contained JavaScript code puts in `ccm.files[ 'filename' ]`, where *filename* is the filename of the JavaScript file.
 Otherwise, the result is the URL.
 Using this convention, a JavaScript file can provide data across domains.
-Publicly fetched data in the global namespace `ccm.files` will be immediately deleted by *ccm*.
+Publicly fetched data in the global namespace `ccm.files` will be immediately deleted by *ccmjs*.
 
 In case of a minimized JavaScript file, ".min" in *filename* can be omitted:
 
@@ -404,7 +404,7 @@ See [here](#dynamic-loading-of-an-image) and [here](#dynamic-loading-of-javascri
 
 All [Resource Data Object](#loading-by-resource-data-object)s passed to `ccm.load` are cloned to prevent them from being changed externally.
 
-In a [Resource Data Object](#loading-by-resource-data-object), the reference to a [*ccm* Instance]() can also be passed for the property `context`.
+In a [Resource Data Object](#loading-by-resource-data-object), the reference to a [*ccmjs* Instance]() can also be passed for the property `context`.
 The resource is then loaded into the instance's [Shadow DOM](https://en.wikipedia.org/wiki/Web_Components#Shadow_DOM).
 
 When a resource is loaded into a specific context, care must be taken that this context has DOM contact.
@@ -453,7 +453,7 @@ const html_string = await ccm.load( {
 
 Result: `Hello, <b>World</b>!`
 
-With `ccm.helper.html2json( html_string )` you can transform the HTML string to *ccm* HTML data.
+With `ccm.helper.html2json( html_string )` you can transform the HTML string to *ccmjs* HTML data.
 
 ## Loading of a CSS File in the `<head>` Context
 
@@ -480,7 +480,7 @@ ccm.load( {
 
 This time the CSS rules contained in the CSS file are now active inside the [Shadow DOM](https://en.wikipedia.org/wiki/Web_Components#Shadow_DOM) and the `<link>` element is appended to the *shadow-root* of `shadow`.
 
-## Loading of a CSS File in the [Shadow DOM](https://en.wikipedia.org/wiki/Web_Components#Shadow_DOM) of a *ccm* Instance
+## Loading of a CSS File in the [Shadow DOM](https://en.wikipedia.org/wiki/Web_Components#Shadow_DOM) of a *ccmjs* Instance
 
 ```js
 const instance =
@@ -492,7 +492,7 @@ ccm.load( {
 } );
 ```
 
-The CSS rules contained in the CSS file are now active inside the [Shadow DOM](https://en.wikipedia.org/wiki/Web_Components#Shadow_DOM) of the *ccm* Instance and the `<link>` element is appended to its *shadow-root*.
+The CSS rules contained in the CSS file are now active inside the [Shadow DOM](https://en.wikipedia.org/wiki/Web_Components#Shadow_DOM) of the *ccmjs* Instance and the `<link>` element is appended to its *shadow-root*.
 
 ## Preloading of an Image
 
@@ -657,4 +657,4 @@ The result is the helper function `sleep` from the loaded Module. It can now be 
 await sleep( 10000 );  // wait 10 seconds
 ```
 
-So in *ccm* it's possible to specify single interchangeable external JavaScript functions as dependencies in the configuration to a *ccm*-based component instance.
+So in *ccmjs* it's possible to specify single interchangeable external JavaScript functions as dependencies in the configuration to a *ccmjs*-based component instance.
