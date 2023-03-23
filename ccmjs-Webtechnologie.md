@@ -1,3 +1,5 @@
+> content is up-to-date for *ccmjs* v27.5.0
+
 # Client-side Component Model (_ccmjs_)
 
 ## Grundprinzip
