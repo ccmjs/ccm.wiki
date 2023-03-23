@@ -32,6 +32,13 @@ Hier ein Beispiel für die Einbettung einer Quiz-App:
 </script>
 ```
 
+## Abgrenzung
+
+Bei [W3C-Webkomponenten](https://developer.mozilla.org/en-US/docs/Web/Web_Components) liegt der Fokus auf HTML und der Erweiterung von HTML-Elementen.
+Bei der _ccmjs_-Webtechnologie liegt der Fokus auf [JavaScript](https://de.wikipedia.org/wiki/JavaScript) und der Konfigurierbarkeit mittels [JSON](https://de.wikipedia.org/wiki/JavaScript_Object_Notation).
+Anders als bei [Angular](https://angular.io/), [React](https://react.dev/) und [Vue.js](https://vuejs.org/) können Komponenten nachträglich zur Laufzeit in Webseiten eingebettet werden.
+Die Einbettung funktioniert auch mehrfach in der selben Webseite konfliktfrei in unterschiedlichen Versionen und Konfigurationen.
+
 # Client-side Component Model (_ccmjs_)
 
 ## Basic Principle
@@ -65,3 +72,10 @@ Here is an example of embedding a quiz app:
   }, document.body );
 </script>
 ```
+
+## Delimitation
+
+[W3C Web Components](https://developer.mozilla.org/en-US/docs/Web/Web_Components) focuses on HTML and the extension of HTML elements.
+The _ccmjs_ web technology focuses on [JavaScript](https://en.wikipedia.org/wiki/JavaScript) and configurability using [JSON](https://en.wikipedia.org/wiki/JavaScript_Object_Notation).
+Unlike [Angular](https://angular.io/), [React](https://react.dev/) and [Vue.js](https://vuejs.org/), components can be subsequently embedded in web pages at runtime.
+The embedding also works multiple times in the same website without conflict in different versions and configurations.
