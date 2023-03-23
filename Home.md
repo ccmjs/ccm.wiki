@@ -6,8 +6,7 @@
 
 Mit dem JavaScript-Befehl `ccm.start(component, config, element)` kann eine Komponente (`component`) mit einer konkreten Konfiguration (`config`) in einen Webseitenbereich (`element`) eingebettet werden. Die von der Komponente realisierte App wird dann mit dieser Konfiguration im Webseitenbereich angezeigt.
 
-Sobald in einer Webseite die `ccm.js` eingebunden ist, steht der `ccm.start`-Befehl zur Verfügung.
-Die `latest`-Version findet sich [hier](https://ccmjs.github.io/ccm/ccm.js).
+Sobald in einer Webseite die [ccm.js](https://ccmjs.github.io/ccm/ccm.js) eingebunden ist, steht die `ccm.start`-Funktion zur Verfügung.
 Hier ein Beispiel für die Einbettung einer Quiz-App:
 
 ```html
@@ -65,8 +64,7 @@ Die Funktion wird hier nicht direkt aufgerufen, sondern erst zur Laufzeit beim A
 
 With the JavaScript command `ccm.start(component, config, element)`, a component (`component`) with a specific configuration (`config`) can be embedded in a web page area (`element`). The app realized by the component is then displayed with this configuration in the website area.
 
-As soon as `ccm.js` is integrated into a website, the ccm.start command is available.
-The latest version can be found [here](https://ccmjs.github.io/ccm/ccm.js).
+As soon as [ccm.js](https://ccmjs.github.io/ccm/ccm.js) is integrated into a webpage, the `ccm.start` function is available.
 Here is an example of embedding a quiz app:
 
 ```html
