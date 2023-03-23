@@ -1,6 +1,6 @@
 > Inhalte sind up-to-date für *ccmjs* v27.5.0
 
-[[Klicke hier für die englische Version.|Einstieg]]
+[[Klicke hier für die englische Version.|Home]]
 
 # Client-side Component Model (_ccmjs_)
 
