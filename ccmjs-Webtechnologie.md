@@ -39,6 +39,11 @@ Bei der _ccmjs_-Webtechnologie liegt der Fokus auf [JavaScript](https://de.wikip
 Anders als bei [Angular](https://angular.io/), [React](https://react.dev/) und [Vue.js](https://vuejs.org/) können Komponenten nachträglich zur Laufzeit in Webseiten eingebettet werden.
 Die Einbettung funktioniert auch mehrfach in der selben Webseite konfliktfrei in unterschiedlichen Versionen und Konfigurationen.
 
+## Abhängigkeiten
+
+Alle abhängigen Ressourcen wie [HTML](https://de.wikipedia.org/wiki/Hypertext_Markup_Language)-Templates, [CSS](https://de.wikipedia.org/wiki/Cascading_Style_Sheets) und andere Komponenten sind über die Konfiguration ohne Codeänderung austauschbar.
+
+
 # Client-side Component Model (_ccmjs_)
 
 ## Basic Principle
@@ -79,3 +84,7 @@ Here is an example of embedding a quiz app:
 The _ccmjs_ web technology focuses on [JavaScript](https://en.wikipedia.org/wiki/JavaScript) and configurability using [JSON](https://en.wikipedia.org/wiki/JavaScript_Object_Notation).
 Unlike [Angular](https://angular.io/), [React](https://react.dev/) and [Vue.js](https://vuejs.org/), components can be subsequently embedded in web pages at runtime.
 The embedding also works multiple times in the same website without conflict in different versions and configurations.
+
+## Dependencies
+
+All dependent resources like [HTML](https://en.wikipedia.org/wiki/Hypertext_Markup_Language) templates, [CSS](https://en.wikipedia.org/wiki/Cascading_Style_Sheets) and other components are interchangeable via configuration without any code change.
