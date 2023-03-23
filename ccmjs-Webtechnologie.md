@@ -52,7 +52,7 @@ Here is an example of embedding a quiz app:
   ccm.start( 'https://ccmjs.github.io/akless-components/quiz/ccm.quiz.js', {
     questions: [
       {
-        "text": "Funktioniert dieses Beispiel?",
+        "text": "Does this example work?",
         "input": "radio",
         "answers": [
           { "text": "Yes", "correct": true },
