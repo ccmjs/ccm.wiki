@@ -26,7 +26,8 @@ Hier ein Beispiel für die Einbettung einer Quiz-App:
           { "text": "Nein" }
         ]
       }
-    ]
+    ],
+    feedback: true
   }, document.body );
 </script>
 ```
@@ -59,7 +60,8 @@ Here is an example of embedding a quiz app:
           { "text": "No" }
         ]
       }
-    ]
+    ],
+    feedback: true
   }, document.body );
 </script>
 ```
