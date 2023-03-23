@@ -99,3 +99,15 @@ The embedding also works multiple times in the same website without conflict in 
 ## Dependencies
 
 All dependent resources like [HTML](https://en.wikipedia.org/wiki/Hypertext_Markup_Language) templates and [CSS](https://en.wikipedia.org/wiki/Cascading_Style_Sheets) are interchangeable via configuration without any code change.
+
+### Example
+
+Here is an example of replacing the HTML template and the CSS:
+
+```js
+ccm.start( 'https://ccmjs.github.io/akless-components/quiz/ccm.quiz.js', {
+  css: [ 'ccm.load', 'https://ccmjs.github.io/akless-components/quiz/resources/weblysleek-v2.css' ],
+  html: [ 'ccm.load', 'https://ccmjs.github.io/akless-components/quiz/resources/templates-v3.html' ],
+  // ...
+}, document.body );
+```
