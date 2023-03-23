@@ -51,7 +51,9 @@ ccm.start( 'https://ccmjs.github.io/akless-components/quiz/ccm.quiz.js', {
 }, document.body );
 ```
 
-Abhängigkeiten
+Abhängige Ressourcen werden mit dem JavaScript-Befehl `ccm.load` geladen.
+Die Funktion wird erst zur Laufzeit aufgerufen, dann werden die Abhängigkeiten aufgelöst.
+...
 
 # Client-side Component Model (_ccmjs_)
 
