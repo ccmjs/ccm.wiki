@@ -78,7 +78,7 @@ Here is an example of embedding a quiz app:
 </script>
 ```
 
-## Delimitation
+## Differentiation
 
 [W3C Web Components](https://developer.mozilla.org/en-US/docs/Web/Web_Components) focuses on HTML and the extension of HTML elements.
 The _ccmjs_ web technology focuses on [JavaScript](https://en.wikipedia.org/wiki/JavaScript) and configurability using [JSON](https://en.wikipedia.org/wiki/JavaScript_Object_Notation).
