@@ -55,5 +55,5 @@ ccm.start( 'https://ccmjs.github.io/akless-components/quiz/ccm.quiz.js', {
 ```
 
 Dependent resources are loaded using the function [[ccm.load|Loading-of-Resources]].
-The function is not called directly here, but at runtime when `ccm.start` is called.
+The function is not called directly here, but when `ccm.start` is called.
 [[Dependencies||Dependencies]] are therefore specified as an array.
