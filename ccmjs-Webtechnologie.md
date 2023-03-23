@@ -4,7 +4,7 @@
 
 Mit dem JavaScript-Befehl `ccm.start(component, config, element)` kann eine Komponente (`component`) mit einer konkreten Konfiguration (`config`) in einen Webseitenbereich (`element`) eingebettet werden. Die von der Komponente realisierte App wird dann mit dieser Konfiguration im Webseitenbereich angezeigt.
 
-## Beispiel
+### Beispiel
 
 Sobald in einer Webseite die `ccm.js` eingebunden ist, steht der `ccm.start`-Befehl zur Verfügung.
 Die `latest`-Version findet sich [hier](https://ccmjs.github.io/ccm/ccm.js).
@@ -41,8 +41,19 @@ Die Einbettung funktioniert auch mehrfach in der selben Webseite konfliktfrei in
 
 ## Abhängigkeiten
 
-Alle abhängigen Ressourcen wie [HTML](https://de.wikipedia.org/wiki/Hypertext_Markup_Language)-Templates, [CSS](https://de.wikipedia.org/wiki/Cascading_Style_Sheets) und andere Komponenten sind über die Konfiguration ohne Codeänderung austauschbar.
+Alle abhängigen Ressourcen wie [HTML](https://de.wikipedia.org/wiki/Hypertext_Markup_Language)-Templates und [CSS](https://de.wikipedia.org/wiki/Cascading_Style_Sheets) sind über die Konfiguration ohne Codeänderung austauschbar.
 
+### Beispiel
+
+Hier ein Beispiel für den Austausch des HTML-Templates und des CSS:
+
+```js
+ccm.start( 'https://ccmjs.github.io/akless-components/quiz/ccm.quiz.js', {
+  css: [ 'ccm.load', 'https://ccmjs.github.io/akless-components/quiz/resources/weblysleek-v2.css' ],
+  html: [ 'ccm.load', 'https://ccmjs.github.io/akless-components/quiz/resources/templates-v3.html' ],
+  // ...
+}, document.body );
+```
 
 # Client-side Component Model (_ccmjs_)
 
@@ -50,7 +61,7 @@ Alle abhängigen Ressourcen wie [HTML](https://de.wikipedia.org/wiki/Hypertext_M
 
 With the JavaScript command `ccm.start(component, config, element)`, a component (`component`) with a specific configuration (`config`) can be embedded in a web page area (`element`). The app realized by the component is then displayed with this configuration in the website area.
 
-## Example
+### Example
 
 As soon as `ccm.js` is integrated into a website, the ccm.start command is available.
 The latest version can be found [here](https://ccmjs.github.io/ccm/ccm.js).
@@ -87,4 +98,4 @@ The embedding also works multiple times in the same website without conflict in 
 
 ## Dependencies
 
-All dependent resources like [HTML](https://en.wikipedia.org/wiki/Hypertext_Markup_Language) templates, [CSS](https://en.wikipedia.org/wiki/Cascading_Style_Sheets) and other components are interchangeable via configuration without any code change.
+All dependent resources like [HTML](https://en.wikipedia.org/wiki/Hypertext_Markup_Language) templates and [CSS](https://en.wikipedia.org/wiki/Cascading_Style_Sheets) are interchangeable via configuration without any code change.
